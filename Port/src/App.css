@@ -1,0 +1,45 @@
+main {
+    color: white;
+    text-align: center;
+    /* background: linear-gradient(0deg, #2e1f3f, #3b2a57, #2e5339, #1f3a29); */
+    /* background: linear-gradient(to bottom right, #4ade80, #f97316, #9333ea); */
+    min-height: 100%;
+    flex-grow: 1;
+}
+
+.app {
+    min-height: 100%;
+}
+
+[class*="col-"] {
+    border: solid black;
+    margin: 10px !important;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.row > * {
+    flex-shrink: 1 !important;
+}
+
+h3,
+p {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+body {
+    background: 
+    /* subtle pixel-grid effect */ linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px), linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px), /* glowing green forest lights */ radial-gradient(circle at 25% 35%, rgba(46, 139, 87, 0.6) 0%, transparent 60%), radial-gradient(circle at 70% 50%, rgba(34, 139, 34, 0.5) 0%, transparent 65%), /* deep magical sky */ linear-gradient(to bottom, #0b1a0f, #0c0c1c) !important;
+
+    background-size: 32px 32px, 32px 32px, cover, cover, cover !important;
+    color: #f0f7e1 !important;
+    font-family: "Press Start 2P", monospace !important; /* Pixel RPG font */
+}
+
+/* Responsive adjustments for a cleaner look on mobile */
+/* @media (max-width: 640px) {
+    body {
+        background-size: 100% 100%, 15px 15px, 15px 15px;
+    }
+} */

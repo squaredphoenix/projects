@@ -1,0 +1,52 @@
+:root {
+	--background: light-dark(#ffffff, #121212);
+	--foreground: light-dark(#000000, #f0f0f0);
+
+	--primary: light-dark(#1e40af, #60a5fa);
+	/* Blue */
+	--secondary: light-dark(#6b7280, #d1d5db);
+	/* Gray */
+	--accent: light-dark(#f59e0b, #facc15);
+	/* Amber */
+
+	--border-color: light-dark(#e5e7eb, #2c2c2c);
+	--card-bg: light-dark(#f9fafb, #1e1e1e);
+	--text-muted: light-dark(#6b7280, #9ca3af);
+	--input-bg: light-dark(#ffffff, #2a2a2a);
+	--input-border: light-dark(#d1d5db, #444);
+	--hover-bg: light-dark(#f3f4f6, #2d2d2d);
+
+	color-scheme: light dark;
+}
+
+body,
+html {
+	background-color: var(--background);
+	color: var(--foreground);
+	font-family: system-ui, sans-serif;
+	margin: 0;
+	text-align: center;
+	margin: 0;
+	padding: 0;
+}
+
+* {
+	padding: 0;
+}
+
+h1 {
+	color: var(--foreground);
+}
+
+p {
+	padding: 0 !important;
+	margin: 0 !important;
+}
+
+footer {
+	width: 100%;
+}
+
+.card-header h1 {
+	color: var(--background) !important;
+}

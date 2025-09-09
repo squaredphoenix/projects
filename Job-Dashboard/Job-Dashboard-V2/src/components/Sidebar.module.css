@@ -1,0 +1,31 @@
+.sidebar {
+	width: 250px;
+	height: calc(100vh - 110px);
+	background-color: var(--sidebar-bg);
+	padding-top: 20px;
+}
+
+.nav {
+	padding-left: 20px;
+	font-size: 1.1rem;
+}
+
+.navItem {
+	margin-bottom: 20px;
+}
+
+.link {
+	color: white;
+	text-decoration: none;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.link:hover {
+	color: var(--sidebar-text-hover);
+}
+
+.link:active {
+	color: var(--sidebar-text-hover);
+}

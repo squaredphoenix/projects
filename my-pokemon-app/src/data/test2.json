@@ -1,0 +1,389 @@
+[
+  {
+    "Dex_Number": "#001",
+    "Pokemon": "Bulbasaur",
+    "captured": false,
+    "games": {
+      "Pikachu": {
+        "in_pokedex": true,
+        "location": "Viridian Forest, Cerulean City Gift"
+      },
+      "Eevee": {
+        "in_pokedex": true,
+        "location": "Viridian Forest, Cerulean City Gift"
+      },
+      "Sword": {
+        "in_pokedex": true,
+        "location": "Master Dojo"
+      },
+      "Shield": {
+        "in_pokedex": true,
+        "location": "Master Dojo"
+      },
+      "Brilliant": {
+        "in_pokedex": true,
+        "location": "Grand Underground - Grassland Cave, Sunlit Cavern, Swampy Cave, Riverbank Cave, Still-Water Cavern, Bogsunk Cavern (after obtaining the National Pokédex)"
+      },
+      "Shining": {
+        "in_pokedex": true,
+        "location": "Grand Underground - Grassland Cave, Sunlit Cavern, Swampy Cave, Riverbank Cave, Still-Water Cavern, Bogsunk Cavern (after obtaining the National Pokédex)"
+      },
+      "Arceus": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Scarlet": {
+        "in_pokedex": true,
+        "location": "Coastal Biome, Torchlit Labyrinth (after boosting biodiversity in the Coastal Biome)"
+      },
+      "Violet": {
+        "in_pokedex": true,
+        "location": "Coastal Biome, Torchlit Labyrinth (after boosting biodiversity in the Coastal Biome)"
+      }
+    }
+  },
+  {
+    "Dex_Number": "#002",
+    "Pokemon": "Ivysaur",
+    "captured": false,
+    "games": {
+      "Pikachu": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Eevee": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Sword": {
+        "in_pokedex": true,
+        "location": "Max Lair (Dynamax Adventure)"
+      },
+      "Shield": {
+        "in_pokedex": true,
+        "location": "Max Lair (Dynamax Adventure)"
+      },
+      "Brilliant": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Shining": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Arceus": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Scarlet": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Violet": {
+        "in_pokedex": false,
+        "location": null
+      }
+    }
+  },
+  {
+    "Dex_Number": "#003",
+    "Pokemon": "Venusaur",
+    "captured": false,
+    "games": {
+      "Pikachu": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Eevee": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Sword": {
+        "in_pokedex": true,
+        "location": "Forest of Focus, Training Lowlands (Max Raid Battle)"
+      },
+      "Shield": {
+        "in_pokedex": true,
+        "location": "Forest of Focus, Training Lowlands (Max Raid Battle)"
+      },
+      "Brilliant": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Shining": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Arceus": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Scarlet": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Violet": {
+        "in_pokedex": false,
+        "location": null
+      }
+    }
+  },
+  {
+    "Dex_Number": "#004",
+    "Pokemon": "Charmander",
+    "captured": false,
+    "games": {
+      "Pikachu": {
+        "in_pokedex": true,
+        "location": "Route 3, Route 4, Rock Tunnel Route 24 (Only one)"
+      },
+      "Eevee": {
+        "in_pokedex": true,
+        "location": "Route 3, Route 4, Rock Tunnel Route 24 (Only one)"
+      },
+      "Sword": {
+        "in_pokedex": true,
+        "location": "Received from Leon at his house in Postwick after becoming Champion (Gigantamax Factor) Hammerlocke Hills, Lake of Outrage (Max Raid Battle)"
+      },
+      "Shield": {
+        "in_pokedex": true,
+        "location": "Received from Leon at his house in Postwick after becoming Champion (Gigantamax Factor) Hammerlocke Hills, Lake of Outrage (Max Raid Battle)"
+      },
+      "Brilliant": {
+        "in_pokedex": true,
+        "location": "Grand Underground - Volcanic Cave, Sandsear Cave, Typhlo Cavern (after obtaining the National Pokédex)"
+      },
+      "Shining": {
+        "in_pokedex": true,
+        "location": "Grand Underground - Volcanic Cave, Sandsear Cave, Typhlo Cavern (after obtaining the National Pokédex)"
+      },
+      "Arceus": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Scarlet": {
+        "in_pokedex": true,
+        "location": "Savanna Biome (after boosting biodiversity in the Savanna Biome)"
+      },
+      "Violet": {
+        "in_pokedex": true,
+        "location": "Savanna Biome (after boosting biodiversity in the Savanna Biome)"
+      }
+    }
+  },
+  {
+    "Dex_Number": "#005",
+    "Pokemon": "Charmeleon",
+    "captured": false,
+    "games": {
+      "Pikachu": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Eevee": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Sword": {
+        "in_pokedex": true,
+        "location": "Hammerlocke Hills, Lake of Outrage (Max Raid Battle), Max Lair (Dynamax Adventure)"
+      },
+      "Shield": {
+        "in_pokedex": true,
+        "location": "Hammerlocke Hills, Lake of Outrage (Max Raid Battle), Max Lair (Dynamax Adventure)"
+      },
+      "Brilliant": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Shining": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Arceus": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Scarlet": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Violet": {
+        "in_pokedex": false,
+        "location": null
+      }
+    }
+  },
+  {
+    "Dex_Number": "#006",
+    "Pokemon": "Charizard",
+    "captured": false,
+    "games": {
+      "Pikachu": {
+        "in_pokedex": true,
+        "location": "Routes 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, and 25"
+      },
+      "Eevee": {
+        "in_pokedex": true,
+        "location": "Routes 1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 22, 23, 24, and 25"
+      },
+      "Sword": {
+        "in_pokedex": true,
+        "location": "Hammerlocke Hills (Max Raid Battle), Lake of Outrage (Max Raid Battle), Fields of Honor, Loop Lagoon (Max Raid Battle)"
+      },
+      "Shield": {
+        "in_pokedex": true,
+        "location": "Hammerlocke Hills (Max Raid Battle), Lake of Outrage (Max Raid Battle), Fields of Honor, Loop Lagoon (Max Raid Battle)"
+      },
+      "Brilliant": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Shining": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Arceus": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Scarlet": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Violet": {
+        "in_pokedex": false,
+        "location": null
+      }
+    }
+  },
+  {
+    "Dex_Number": "#007",
+    "Pokemon": "Squirtle",
+    "captured": false,
+    "games": {
+      "Pikachu": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Eevee": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Sword": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Shield": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Brilliant": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Shining": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Arceus": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Scarlet": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Violet": {
+        "in_pokedex": false,
+        "location": null
+      }
+    }
+  },
+  {
+    "Dex_Number": "#008",
+    "Pokemon": "Wartortle",
+    "captured": false,
+    "games": {
+      "Pikachu": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Eevee": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Sword": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Shield": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Brilliant": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Shining": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Arceus": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Scarlet": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Violet": {
+        "in_pokedex": false,
+        "location": null
+      }
+    }
+  },
+  {
+    "Dex_Number": "#009",
+    "Pokemon": "Blastoise",
+    "captured": false,
+    "games": {
+      "Pikachu": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Eevee": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Sword": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Shield": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Brilliant": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Shining": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Arceus": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Scarlet": {
+        "in_pokedex": false,
+        "location": null
+      },
+      "Violet": {
+        "in_pokedex": false,
+        "location": null
+      }
+    }
+  }
+]

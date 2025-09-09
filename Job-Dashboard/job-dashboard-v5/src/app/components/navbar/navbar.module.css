@@ -1,0 +1,12 @@
+.brand{
+    text-align: left !important;
+    width: 70%;
+}
+
+.dropdown :global(.dropdown-item) {
+    padding: 10px !important;
+}
+
+.dropdown :global(.dropdown-divider) {
+  background-color: white; /* or any color you want */
+}

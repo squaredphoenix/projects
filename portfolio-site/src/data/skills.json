@@ -1,0 +1,142 @@
+{
+  "Web": {
+    "level": 5,
+    "icon": "💻",
+    "children": ["Frontend"]
+  },
+  "Frontend": {
+    "level": 1,
+    "icon": "🌐",
+    "children": ["HTML"]
+  },
+  "HTML": {
+    "level": 1,
+    "icon": "📘",
+    "children": ["JavaScript", "CSS"]
+  },
+  "CSS": {
+    "level": 1,
+    "icon": "🎨",
+    "children": ["Bootstrap"]
+  },
+  "Bootstrap": {
+    "level": 2,
+    "icon": "🧱",
+    "children": []
+  },
+  "JavaScript": {
+    "level": 2,
+    "icon": "⚙️",
+    "children": ["jQuery", "Ajax", "Handlebars", "React", "Backend"]
+  },
+  "jQuery": {
+    "level": 2,
+    "icon": "🔁",
+    "children": []
+  },
+  "Ajax": {
+    "level": 2,
+    "icon": "🔀",
+    "children": []
+  },
+  "Handlebars": {
+    "level": 2,
+    "icon": "🧩",
+    "children": []
+  },
+  "React": {
+    "level": 3,
+    "icon": "⚛️",
+    "children": ["Frontend Master"]
+  },
+  "Frontend Master": {
+    "level": 4,
+    "icon": "🌟",
+    "children": []
+  },
+  "Backend": {
+    "level": 3,
+    "icon": "🖥️",
+    "children": ["Node.js", "PHP", "ASP.NET"]
+  },
+  "Node.js": {
+    "level": 3,
+    "icon": "🌳",
+    "children": ["Express.js"]
+  },
+  "Express.js": {
+    "level": 3,
+    "icon": "🚂",
+    "children": ["REST APIs"]
+  },
+  "REST APIs": {
+    "level": 3,
+    "icon": "📡",
+    "children": ["Databases", "Optional Enhancements"]
+  },
+  "PHP": {
+    "level": 3,
+    "icon": "🐘",
+    "children": []
+  },
+  "ASP.NET": {
+    "level": 3,
+    "icon": "🏢",
+    "children": []
+  },
+  "Databases": {
+    "level": 4,
+    "icon": "🗄️",
+    "children": ["MySQL", "PostgreSQL", "Microsoft SQL", "MongoDB"]
+  },
+  "MySQL": {
+    "level": 4,
+    "icon": "🐬",
+    "children": []
+  },
+  "PostgreSQL": {
+    "level": 4,
+    "icon": "🐘",
+    "children": []
+  },
+  "Microsoft SQL": {
+    "level": 4,
+    "icon": "🧠",
+    "children": []
+  },
+  "MongoDB": {
+    "level": 4,
+    "icon": "🍃",
+    "children": []
+  },
+  "Optional Enhancements": {
+    "level": 5,
+    "icon": "✨",
+    "children": ["AWS", "Microsoft Azure", "Firebase", "Docker", "DevOps"]
+  },
+  "AWS": {
+    "level": 5,
+    "icon": "☁️",
+    "children": []
+  },
+  "Microsoft Azure": {
+    "level": 5,
+    "icon": "☁️",
+    "children": []
+  },
+  "Firebase": {
+    "level": 5,
+    "icon": "☁️",
+    "children": []
+  },
+  "Docker": {
+    "level": 5,
+    "icon": "🐳",
+    "children": []
+  },
+  "DevOps": {
+    "level": 5,
+    "icon": "🔧",
+    "children": []
+  }
+}

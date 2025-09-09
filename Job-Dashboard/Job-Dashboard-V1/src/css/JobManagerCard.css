@@ -1,0 +1,18 @@
+.job-manager-card.shadow-sm.border-0.rounded-lg.card {
+	min-height: 436px !important;
+}
+
+.table th,
+.table td {
+	vertical-align: middle;
+	text-align: center;
+}
+
+.job-manager-card button {
+	margin-top: 16px;
+	font-size: 0.9rem;
+}
+
+.job-manager-card .col-6 {
+	padding: 0 !important;
+}

@@ -1,0 +1,10 @@
+.nav {
+	background-color: var(--navbar-bg);
+	padding: 10px;
+	display: flex;
+	justify-content: space-around;
+}
+
+.customSwitch {
+	margin-right: 10px;
+}

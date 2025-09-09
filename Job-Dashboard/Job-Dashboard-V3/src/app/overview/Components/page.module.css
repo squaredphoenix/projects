@@ -1,0 +1,12 @@
+.cardHeader {
+	background-color: #235347;
+	color: white;
+}
+
+.cardTitle {
+	margin: 0 !important;
+}
+
+.cardBody {
+	background-color: #eee7d7;
+}

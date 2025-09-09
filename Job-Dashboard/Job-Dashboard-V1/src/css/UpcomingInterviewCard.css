@@ -1,0 +1,21 @@
+.upcoming-interview-card .card-body {
+    padding: 0;
+}
+
+.interview-item {
+    padding: 5px;
+    background-color: #fff;
+}
+
+.interview-details h5 {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.interview-details p {
+    margin: 5px 0;
+}
+
+.list-unstyled {
+    margin: 0;
+}
