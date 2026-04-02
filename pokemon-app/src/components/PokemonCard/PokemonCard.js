@@ -5,17 +5,12 @@ const PokemonCard = ({ pokemon, toggleCaptured, setExpandedId, isExpanded }) => 
     const grouped = groupGamesByLocation(pokemon.games);
 
     return (
-        <Card className="flex-shrink-0 d-flex flex-row shadow-sm" style={{ minWidth: "fit-content", borderRadius: "12px" }}>
+        <Card className="" style={{ minWidth: "fit-content", borderRadius: "12px" }}>
             {/* Left Section */}
             <div className="bg-light text-center d-flex flex-column align-items-center p-2" style={{ width: 150, borderRadius: "12px", height: "100%" }}>
                 <div className="d-flex flex-column align-items-center" style={{ width: "100%", height: "100%", cursor: "pointer" }} onClick={() => setExpandedId((prev) => (prev === pokemon.Dex_Number ? null : pokemon.Dex_Number))}>
                     <div style={{ borderBottom: "1px solid black", width: "100%" }}>
                         <Image src={`./images/${pokemon.Pokemon}.png`} alt={pokemon.Pokemon} fluid className="mb-2" style={{ width: "80%" }} />
-                    </div>
-                    <div className="m-3" style={{ height: "100%" }}>
-                        <h6 className="my-3" style={{ writingMode: "vertical-rl", textOrientation: "upright" }}>
-                            {pokemon.Pokemon}
-                        </h6>
                     </div>
                     <div className="w-100 border-top py-1">
                         <strong>{pokemon.Dex_Number}</strong>

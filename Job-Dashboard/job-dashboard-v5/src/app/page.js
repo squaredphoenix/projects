@@ -1,222 +1,86 @@
 "use client";
 import React from "react";
-import { Table, Row, Col, Card } from "react-bootstrap";
-import style from "./page.module.css"; // Assuming you have a CSS module for styles
+import { Row, Col, Card, Spinner, Alert, Container } from "react-bootstrap";
+import style from "./page.module.css";
+
+import useApplications from "../hooks/useApplications";
+import ApplicationStatusChart from "./components/Overview/applicationStatusChart";
+import JobStatusCards from "./components/Overview/JobStatusCards";
+import RecentApplicationsTable from "./components/Overview/RecentApplicationsTable";
+import ApplicationGoalsCard from "./components/Overview/ApplicationGoalsCard";
 
 export default function Home() {
+    const { jobs, isLoading, error } = useApplications();
+
+    const jobsToDisplay = jobs.slice(0, 5);
+
+    if (isLoading) {
+        return (
+            <main className={style.main}>
+                <Container className={style.loadingContainer}>
+                    <Spinner animation="border" variant="primary" style={{ width: "3rem", height: "3rem" }} />
+                    <p className="text-muted mt-3">Loading your dashboard...</p>
+                </Container>
+            </main>
+        );
+    }
+
+    if (error) {
+        return (
+            <main className={style.main}>
+                <Container>
+                    <Alert variant="danger" className="shadow-sm">
+                        <Alert.Heading>⚠️ Error Loading Dashboard</Alert.Heading>
+                        <p className="mb-0">{error}</p>
+                    </Alert>
+                </Container>
+            </main>
+        );
+    }
+
     return (
-        <main className={`${style.main}`}>
-            <h1>Overview</h1>
-            <Row className="d-flex flex-wrap gap-5">
-                <Col>
-                    <Card className="h-100">
-                        <Card.Header>
-                            <Card.Title>Appied</Card.Title>
-                        </Card.Header>
-                        <Card.Body>
-                            <h3>50</h3>
-                        </Card.Body>
-                    </Card>
-                </Col>
-                <Col>
-                    <Card className="h-100">
-                        <Card.Header>
-                            <Card.Title>Interview</Card.Title>
-                        </Card.Header>
-                        <Card.Body>
-                            <h3>0</h3>
-                        </Card.Body>
-                    </Card>
-                </Col>
-                <Col>
-                    <Card className="h-100">
-                        <Card.Header>
-                            <Card.Title>Offered</Card.Title>
-                        </Card.Header>
-                        <Card.Body>
-                            <h3>0</h3>
-                        </Card.Body>
-                    </Card>
-                </Col>
-                <Col>
-                    <Card className="h-100">
-                        <Card.Header>
-                            <Card.Title>Rejected</Card.Title>
-                        </Card.Header>
-                        <Card.Body>
-                            <h3>40</h3>
-                        </Card.Body>
-                    </Card>
-                </Col>
-            </Row>
-            <Row className="gap-3">
-                <Col>
-                    <Card className="h-100">
-                        <Card.Header>
-                            <Card.Title>Recent Jobs</Card.Title>
-                        </Card.Header>
-                        <Card.Body className="p-2">
-                            <Table bordered className={`${style.table}`}>
-                                <thead>
-                                    <tr>
-                                        <th>Job</th>
-                                        <th>Company</th>
-                                        <th>Date</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td>Software Engineer</td>
-                                        <td>Tech Corp</td>
-                                        <td>01-10-2025</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Data Analyst</td>
-                                        <td>Data Solutions</td>
-                                        <td>01-10-2025</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Product Manager</td>
-                                        <td>Innovate Inc.</td>
-                                        <td>01-10-2025</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Product Manager</td>
-                                        <td>Innovate</td>
-                                        <td>01-10-2025</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Product Manager</td>
-                                        <td>Innovate Inc.</td>
-                                        <td>01-10-2025</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Product Manager</td>
-                                        <td>Inc.</td>
-                                        <td>01-10-2025</td>
-                                    </tr>
-                                </tbody>
-                            </Table>
-                        </Card.Body>
-                    </Card>
-                </Col>
-                <Col lg={3}>
-                    <Card className={`${style.goal} w-100`}>
-                        <Card.Header>
-                            <Card.Title>Goal</Card.Title>
-                        </Card.Header>
-                        <Card.Body className="p-3">
-                            <div className="mb-3">
-                                <span className="badge bg-primary p-1 me-2">Monthly</span>
-                                <strong>50</strong> / 60
-                                <span className="float-end text-primary">83%</span>
-                                <div className="progress mt-1 bg-light">
-                                    <div className="progress-bar" style={{ width: "83%" }}></div>
-                                </div>
-                            </div>
-                            <div className="mb-3">
-                                <span className="badge bg-success p-1 me-2">Weekly</span>
-                                <strong>12</strong> / 15
-                                <span className="float-end text-success">80%</span>
-                                <div className="progress mt-1">
-                                    <div className="progress-bar bg-success" style={{ width: "80%" }}></div>
-                                </div>
-                            </div>
-                            <div>
-                                <span className="badge bg-info p-1 me-2">Daily</span>
-                                <strong>1</strong> / 2<span className="float-end text-info">50%</span>
-                                <div className="progress mt-1">
-                                    <div className="progress-bar bg-info" style={{ width: "50%" }}></div>
-                                </div>
-                            </div>
-                        </Card.Body>
-                    </Card>
-                </Col>
-            </Row>
-            <Row className="gap-3">
-                <Col>
-                    <Card className="h-100">
-                        <Card.Header>
-                            <Card.Title>Recent Jobs</Card.Title>
-                        </Card.Header>
-                        <Card.Body className="p-2">
-                            <Table bordered className={`${style.table}`}>
-                                <thead>
-                                    <tr>
-                                        <th>Job</th>
-                                        <th>Company</th>
-                                        <th>Date</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    <tr>
-                                        <td>Software Engineer</td>
-                                        <td>Tech Corp</td>
-                                        <td>01-10-2025</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Data Analyst</td>
-                                        <td>Data Solutions</td>
-                                        <td>01-10-2025</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Product Manager</td>
-                                        <td>Innovate Inc.</td>
-                                        <td>01-10-2025</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Product Manager</td>
-                                        <td>Innovate</td>
-                                        <td>01-10-2025</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Product Manager</td>
-                                        <td>Innovate Inc.</td>
-                                        <td>01-10-2025</td>
-                                    </tr>
-                                    <tr>
-                                        <td>Product Manager</td>
-                                        <td>Inc.</td>
-                                        <td>01-10-2025</td>
-                                    </tr>
-                                </tbody>
-                            </Table>
-                        </Card.Body>
-                    </Card>
-                </Col>
-                <Col lg={3}>
-                    <Card className={`${style.goal} w-100`}>
-                        <Card.Header>
-                            <Card.Title>Goal</Card.Title>
-                        </Card.Header>
-                        <Card.Body className="p-3">
-                            <div className="mb-3">
-                                <span className="badge bg-primary p-1 me-2">Monthly</span>
-                                <strong>50</strong> / 60
-                                <span className="float-end text-primary">83%</span>
-                                <div className="progress mt-1 bg-light">
-                                    <div className="progress-bar" style={{ width: "83%" }}></div>
-                                </div>
-                            </div>
-                            <div className="mb-3">
-                                <span className="badge bg-success p-1 me-2">Weekly</span>
-                                <strong>12</strong> / 15
-                                <span className="float-end text-success">80%</span>
-                                <div className="progress mt-1">
-                                    <div className="progress-bar bg-success" style={{ width: "80%" }}></div>
-                                </div>
-                            </div>
-                            <div>
-                                <span className="badge bg-info p-1 me-2">Daily</span>
-                                <strong>1</strong> / 2<span className="float-end text-info">50%</span>
-                                <div className="progress mt-1">
-                                    <div className="progress-bar bg-info" style={{ width: "50%" }}></div>
-                                </div>
-                            </div>
-                        </Card.Body>
-                    </Card>
-                </Col>
-            </Row>
+        <main className={style.main}>
+            <Container>
+                <Row className={style.pageHeader}>
+                    <Col>
+                        <h1 className={style.pageTitle}>
+                            <span>📊</span>
+                            Job Application Dashboard - <div className={style.pageSubtitle}>Track and manage your job applications in one place</div>
+                        </h1>
+                    </Col>
+                </Row>
+
+                <Row className="g-3">
+                    <Col lg={6}>
+                        <JobStatusCards jobs={jobs} />
+                    </Col>
+
+                    <Col lg={6}>
+                        <Card className={`${style.chartCard}`}>
+                            <Card.Header>
+                                <Card.Title as="h6" className="mb-0">
+                                    Application Status Distribution
+                                </Card.Title>
+                            </Card.Header>
+                            <Card.Body className={style.chartContainer}>
+                                <ApplicationStatusChart jobs={jobs} />
+                            </Card.Body>
+                        </Card>
+                    </Col>
+                </Row>
+
+                <div className={style.sectionDivider}></div>
+
+                <Row className="g-3">
+                    <Col lg={9}>
+                        <RecentApplicationsTable jobs={jobsToDisplay} />
+                    </Col>
+
+                    <Col lg={3}>
+                        <ApplicationGoalsCard jobs={jobs} />
+                    </Col>
+                </Row>
+            </Container>
         </main>
     );
 }

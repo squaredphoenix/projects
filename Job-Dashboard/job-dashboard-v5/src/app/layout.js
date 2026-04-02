@@ -2,8 +2,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import Navbar from "./components/navbar/Navbar";
-import Sidebar from "./components/Sidebar";
-import Footer from "./components/Footer";
+import Footer from "./components/Footer/Footer";
 import Container from "react-bootstrap/Container";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
@@ -26,14 +25,21 @@ export const metadata = {
 export default function RootLayout({ children }) {
     return (
         <html lang="en">
-            <body className={`${geistSans.variable} ${geistMono.variable} d-flex flex-column`} style={{ minHeight: "100vh" }}>
+            <body className={`${geistSans.variable} ${geistMono.variable} d-flex flex-column`} style={{ height: "100vh", backgroundColor: "#94a3b8" }}>
                 <Navbar />
-                <Container fluid className="main-content-wrapper d-flex flex-column flex-grow-1">
-                    <Row className="flex-grow-1 flex-nowrap">
-                        <Col xs={12} md={3} lg={2} className="d-none d-md-block bg-success p-3" as="aside">
-                            <Sidebar />
+                <Container fluid className="main-content-wrapper d-flex flex-column flex-grow-1" style={{ padding: 0 }}>
+                    <Row className="flex-grow-1 g-0" style={{ margin: 0 }}>
+                        <Col
+                            className="flex-grow-1"
+                            style={{
+                                padding: 0,
+                                overflowY: "auto",
+                                maxHeight: "calc(100vh - 56px)",
+                                backgroundColor: "#94a3b8",
+                            }}
+                        >
+                            {children}
                         </Col>
-                        <Col className="p-3 flex-grow-1">{children}</Col>
                     </Row>
                 </Container>
                 <Footer />

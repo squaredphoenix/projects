@@ -17,7 +17,7 @@ const App = () => {
         <Container fluid className="App">
             <Row className="p-4" style={{ height: "100vh" }}>
                 <Filters allGames={allGames} selectedGames={selectedGames} selectCapture={selectCapture} selectExclude={selectExclude} selectTrackable={selectTrackable} toggleGame={toggleGame} setSelectedCapture={setSelectedCapture} toggleExclude={toggleExclude} toggleTrackable={toggleTrackable} />
-                <Col xs={12} md={10} style={{ maxHeight: "100vh" }}>
+                <Col xs={12} md={6} style={{ maxHeight: "100vh" }}>
                     <div className="d-flex flex-column" style={{ height: "100%" }}>
                         <h3>Pokémon</h3>
                         <PokemonList pokemon={filteredPokemon} toggleCaptured={toggleCapturedStats} setExpandedId={setExpandedId} expandedId={expandedId} />

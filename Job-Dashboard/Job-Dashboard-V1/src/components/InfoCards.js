@@ -1,9 +1,9 @@
-import { React, forwardRef, useState, useEffect } from 'react';
-import { Card } from 'react-bootstrap';
-import { Doughnut } from 'react-chartjs-2';
-import { Chart, ArcElement, Tooltip, Legend } from 'chart.js';
-import ChartDataLabels from 'chartjs-plugin-datalabels';
-import '../css/NavBar.css';
+import { React, forwardRef, useState, useEffect } from "react";
+import { Card } from "react-bootstrap";
+import { Doughnut } from "react-chartjs-2";
+import { Chart, ArcElement, Tooltip, Legend } from "chart.js";
+import ChartDataLabels from "chartjs-plugin-datalabels";
+// import '../css/NavBar.css';
 
 Chart.register(ArcElement, Tooltip, Legend, ChartDataLabels);
 
@@ -25,14 +25,14 @@ const JobTrackerCard = forwardRef((props, ref) => {
         let acceptedCount = 0;
 
         // Calculate counts based on the jobs array
-        jobs.forEach(job => {
-            if (job.status === 'Applied') {
+        jobs.forEach((job) => {
+            if (job.status === "Applied") {
                 appliedCount++;
-            } else if (job.status === 'Rejected') {
+            } else if (job.status === "Rejected") {
                 rejectedCount++;
-            } else if (job.status === 'Interview') {
+            } else if (job.status === "Interview") {
                 interviewsCount++;
-            } else if (job.status === 'Accepted') {
+            } else if (job.status === "Accepted") {
                 acceptedCount++;
             }
         });
@@ -46,18 +46,18 @@ const JobTrackerCard = forwardRef((props, ref) => {
 
     // Original data and labels
     const rawData = [applied, rejected, interviews, accepted]; // Example with a zero for Rejected
-    const rawLabels = ['Applied', 'Rejected', 'Interviews', 'Accepted'];
-    const backgroundColors = ['#007bff', '#dc3545', '#17a2b8', '#28a745']; // Original colors
+    const rawLabels = ["Applied", "Rejected", "Interviews", "Accepted"];
+    const backgroundColors = ["#007bff", "#dc3545", "#17a2b8", "#28a745"]; // Original colors
 
     // Filter data for the chart, excluding zero values
-    const filteredData = rawData.filter(value => value !== 0);
+    const filteredData = rawData.filter((value) => value !== 0);
     const filteredColors = backgroundColors.filter((_, index) => rawData[index] !== 0);
 
     const data = {
         labels: rawLabels, // Only non-zero labels
         datasets: [
             {
-                label: 'Job Application Stats',
+                label: "Job Application Stats",
                 data: filteredData, // Only non-zero data
                 backgroundColor: filteredColors, // Only colors for non-zero data
                 hoverBackgroundColor: filteredColors,
@@ -69,7 +69,7 @@ const JobTrackerCard = forwardRef((props, ref) => {
     const options = {
         responsive: true,
         maintainAspectRatio: false,
-        cutout: '60%',
+        cutout: "60%",
         layout: {
             padding: {
                 top: 0,
@@ -81,7 +81,7 @@ const JobTrackerCard = forwardRef((props, ref) => {
         plugins: {
             legend: {
                 display: true,
-                position: 'right',
+                position: "right",
                 labels: {
                     boxWidth: 10,
                     padding: 10,
@@ -96,14 +96,14 @@ const JobTrackerCard = forwardRef((props, ref) => {
                 },
             },
             datalabels: {
-                color: 'black',
+                color: "black",
                 formatter: (value, context) => {
                     const total = context.dataset.data.reduce((acc, val) => acc + val, 0);
                     const percentage = ((value / total) * 100).toFixed(1);
                     return `${percentage}%`;
                 },
                 font: {
-                    weight: 'bold',
+                    weight: "bold",
                     size: 12,
                 },
             },

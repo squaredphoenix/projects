@@ -5,7 +5,7 @@ import { CAPTURE_OPTIONS, EXCLUDE_OPTIONS, TRACKABLE_OPTIONS } from "../../const
 
 const Filters = ({ allGames, selectedGames, selectCapture, selectExclude, selectTrackable, toggleGame, setSelectedCapture, toggleExclude, toggleTrackable }) => {
     return (
-        <Col xs={12} md={2} style={{ maxHeight: "100vh", padding: "0px" }}>
+        <Col xs={12} md={6} style={{ maxHeight: "100vh", padding: "0px" }}>
             <h3 style={{ textAlign: "center" }}>Filters</h3>
             <Container style={{ border: "2px solid black", padding: "12px", marginTop: "16px" }}>
                 <FilterSection title="Games" options={allGames} selected={selectedGames} toggle={toggleGame} />

@@ -26,7 +26,7 @@ function App() {
 
             {/* Main Section */}
             <main>
-                <Container fluid>
+                {/* <Container fluid>
                     <Row>
                         <Col md={12}>
                             <h3>About Me</h3>
@@ -50,6 +50,14 @@ function App() {
                     <Row>
                         <Col md={12}>
                             <h3>Projects</h3>
+                        </Col>
+                    </Row>
+                </Container> */}
+
+                <Container fluid>
+                    <Row>
+                        <Col md={12}>
+                            <h3>About Me</h3>
                         </Col>
                     </Row>
                 </Container>
