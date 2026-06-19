@@ -1,0 +1,1778 @@
+[
+  {
+    "id": "job-001",
+    "companyName": "Nintendo",
+    "roleTitle": "Engineer, UX",
+    "salaryRange": {
+      "min": 120900,
+      "max": 217650,
+      "currency": "USD"
+    },
+    "location": "Redmond, WA",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "medium",
+    "applicationDate": "2026-05-22",
+    "interviewDates": [],
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Angular",
+      "UX"
+    ]
+  },
+  {
+    "id": "job-1779756610090",
+    "companyName": "Spurs Sports & Entertainment",
+    "roleTitle": "Jr. Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "San Antonio, TX",
+    "workMode": "remote",
+    "status": "applied",
+    "priority": "medium",
+    "applicationDate": "2026-05-21",
+    "interviewDates": [],
+    "tags": ["Sports"]
+  },
+  {
+    "id": "job-1779756654267",
+    "companyName": "DataAnnotation",
+    "roleTitle": "AI Fixing",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Remote",
+    "workMode": "remote",
+    "status": "applied",
+    "priority": "medium",
+    "applicationDate": "2026-05-19",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779756774616",
+    "companyName": "Highwire",
+    "roleTitle": "Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Boise, ID",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-04-28",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779756869125",
+    "companyName": "RTX",
+    "roleTitle": "2026 Raytheon Full Time - Software Engineer I - (Onsite)",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Fort Wayne, IN",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-04-28",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779757071664",
+    "companyName": "NBA - Memphis Grizzlies",
+    "roleTitle": "UI/UX Developer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Memphis, TN",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "medium",
+    "applicationDate": "2026-04-28",
+    "interviewDates": [],
+    "tags": ["Sports"]
+  },
+  {
+    "id": "job-1779757328318",
+    "companyName": "Garmin",
+    "roleTitle": ".NET Core Software Engineer 1",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Chandler, AZ",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-04-17",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779757383792",
+    "companyName": "PlayStation Global",
+    "roleTitle": "Software Engineer I",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Madison, WI",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-03-30",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779757719204",
+    "companyName": "Shoot Straight",
+    "roleTitle": "Web Developer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Apopka, FL",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "medium",
+    "applicationDate": "2026-03-27",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779760849882",
+    "companyName": "St. Louis Cardinals",
+    "roleTitle": "Application Developer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "St. Louis, MO",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "medium",
+    "applicationDate": "2026-03-16",
+    "interviewDates": [],
+    "tags": ["Sports"]
+  },
+  {
+    "id": "job-1779760896340",
+    "companyName": "Lockheed Martin",
+    "roleTitle": "Software Engineer - Early Career",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Cape Canaveral-FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-02-16",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761008073",
+    "companyName": "Radiance Technologies",
+    "roleTitle": "Software Engineer (Web Applications/Data Platforms)",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Huntsville, AL",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "medium",
+    "applicationDate": "2026-02-11",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761048563",
+    "companyName": "Metecs",
+    "roleTitle": "Junior Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Houston, TX",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "medium",
+    "applicationDate": "2026-02-03",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761094148",
+    "companyName": "Amentum",
+    "roleTitle": "Launch System Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Florida-Kennedy Space Center, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-01-30",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761135360",
+    "companyName": "SpaceX",
+    "roleTitle": "Application Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Cape Canaveral, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-01-29",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761174403",
+    "companyName": "Nintendo",
+    "roleTitle": "Tools Engineer (Retro Studios)",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Austin, TX",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "medium",
+    "applicationDate": "2026-01-27",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761250776",
+    "companyName": "Delta Air Lines",
+    "roleTitle": "Associate Software Development Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Atlanta, GA",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "medium",
+    "applicationDate": "2026-01-22",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761288914",
+    "companyName": "NIKE",
+    "roleTitle": "Software Engineer I",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Beaverton, OR",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-01-16",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761437373",
+    "companyName": "NetherRealm Studios (WB Games)",
+    "roleTitle": "Associate Software Engineer (Temporary)",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Chicago, IL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-01-03",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761469333",
+    "companyName": "UF",
+    "roleTitle": "Junior Software Developer - Web & Mobile",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Gainesville, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-01-03",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761503318",
+    "companyName": "Rovex Technologies Corporation",
+    "roleTitle": "Software Engineer - Robotics",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Gainesville, FL",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "medium",
+    "applicationDate": "2026-01-02",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761532183",
+    "companyName": "MLB",
+    "roleTitle": "Associate Software Engineer, Baseball Enterprise",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Boulder, CO",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2025-12-24",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761562838",
+    "companyName": "Mojang Studios",
+    "roleTitle": "Software Engineer, Minecraft",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Redmond, WA",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2025-12-18",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761589996",
+    "companyName": "Warner Bros. Discovery",
+    "roleTitle": "Associate Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "New York City, NY or Atlanta, GA",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2025-12-17",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761614672",
+    "companyName": "Pokemon",
+    "roleTitle": "Associate Game Producer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Bellevue, WA",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2025-12-12",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761641709",
+    "companyName": "Aspire",
+    "roleTitle": "Information System Developer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Orlando, FL",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "low",
+    "applicationDate": "2025-12-11",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761696685",
+    "companyName": "Nintendo",
+    "roleTitle": "Tools Engineer (Retro Studios) V1",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Austin, TX",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "low",
+    "applicationDate": "2025-11-25",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761737403",
+    "companyName": "MTA",
+    "roleTitle": "Application Developer Analyst 1-5 - Java/GIS (TCU) ",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "New York City, NY",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761850434",
+    "companyName": "Rockstar Games",
+    "roleTitle": "Full Stack Developer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "New York City, NY",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761872707",
+    "companyName": "SpaceX",
+    "roleTitle": "Software Engineer (Starship Quality) ",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Starbase, TX",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761895118",
+    "companyName": "FIRST FR",
+    "roleTitle": "Web Developer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Boulder, CO",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761921737",
+    "companyName": "General Dynamics",
+    "roleTitle": "Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Orlando, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761946420",
+    "companyName": "Leidos",
+    "roleTitle": "Junior Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Omaha, NE",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779761974636",
+    "companyName": "Adobe",
+    "roleTitle": "Software Development Engineer (R160302)",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Lehi, UT",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762004798",
+    "companyName": "MLB",
+    "roleTitle": "Job Quality Assurance (Part-Time)",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "New York, NY",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762035122",
+    "companyName": "SpaceX",
+    "roleTitle": "Application Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Bastrop, TX",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762094165",
+    "companyName": "Bethesda Game Studios",
+    "roleTitle": "Build Programmer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Rockville, MD or Austin, TX or Dallas, TX",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762115023",
+    "companyName": "Twitch",
+    "roleTitle": "Frontend Engineer I",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "New York, NY",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762138817",
+    "companyName": "EA",
+    "roleTitle": "Software Engineer - CRM",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Austin, TX",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762162934",
+    "companyName": "IBM",
+    "roleTitle": "Software Development Engineer 1",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Bellevue, WA",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762188187",
+    "companyName": "Warner Bros. Discovery",
+    "roleTitle": "Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Needham, MA",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762214861",
+    "companyName": "Rockstar Games",
+    "roleTitle": "Associate Software Engineer (C++)",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "New York, NY",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762235571",
+    "companyName": "Blue Origin",
+    "roleTitle": "Software Development Engineer I – Early Career 2025 University Grad",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Florida-Kennedy Space Center, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762268261",
+    "companyName": "Pokemon",
+    "roleTitle": "Software Development Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Bellevue, WA",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "medium",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762299902",
+    "companyName": "Lockheed Martin",
+    "roleTitle": "\tSoftware Engineer - Digital Tools & Engineering- Level 1",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Orlando, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762331080",
+    "companyName": "AMD",
+    "roleTitle": "Full Stack Engineer -Software Infrastructure",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Austin, TX",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762353992",
+    "companyName": "L3Harris Technologies",
+    "roleTitle": "Associate, Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Tulsa, OK",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762375981",
+    "companyName": "ZeniMax Media Inc. / Bethesda Game Studios / id Software",
+    "roleTitle": "Game Development Automation & Stability Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Richardson, TX",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762401679",
+    "companyName": "Epic Game",
+    "roleTitle": "\tSoftware Engineer, Developer Relations",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Cary, NC",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762427742",
+    "companyName": "Nintendo",
+    "roleTitle": "Web QA Specialist",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Redmond, WA",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762453242",
+    "companyName": "Disney",
+    "roleTitle": "Software Engineer I",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Seattle, WA or New York, NY",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762476167",
+    "companyName": "Amazon",
+    "roleTitle": "Software Development Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Newark, NJ",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762502958",
+    "companyName": "ZeniMax Media Inc. / Bethesda Game Studios",
+    "roleTitle": "Associate Systems Designer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Rockville, MD or Austin, TX or Dallas, TX",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762550027",
+    "companyName": "Northrop Grumman",
+    "roleTitle": "2025 Associate Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Orlando, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762570687",
+    "companyName": "Wizards of the Coast",
+    "roleTitle": "\tSoftware Development Engineer - Arena Content Engineering",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Renton, WA",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762592941",
+    "companyName": "DoorDash",
+    "roleTitle": "Software Engineer, Frontend (All Teams)",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "New York, NY",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762615052",
+    "companyName": "PlayStation Global",
+    "roleTitle": "Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Madison, WI",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779762634847",
+    "companyName": "Adobe",
+    "roleTitle": "2025 University Graduate - Software Engineer (R148217)",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "New York, NY",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767342071",
+    "companyName": "Twitch",
+    "roleTitle": "Software Engineer 1",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Seattle, WA",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767384965",
+    "companyName": "Microsoft",
+    "roleTitle": "Software Engineer - Fullstack / FTE SWE Southeast",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Redmond, WA",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767424377",
+    "companyName": "Spotify",
+    "roleTitle": "Backend Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "New York, NY",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767446739",
+    "companyName": "Spotify",
+    "roleTitle": "Data Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "New York, NY",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767473954",
+    "companyName": "Saronic",
+    "roleTitle": "Full Stack Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Austin, TX",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767492064",
+    "companyName": "Aspyr Media",
+    "roleTitle": "Associate 1 Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Austin, TX",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767518197",
+    "companyName": "SAIC",
+    "roleTitle": "DevSecOps Engineer Associate",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Omaha, NE",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767616770",
+    "companyName": "Amazon",
+    "roleTitle": "Front-End Engineer I",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Seattle, WA",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767639912",
+    "companyName": "SpaceX",
+    "roleTitle": "Backend Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Redmond, WA",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767661760",
+    "companyName": "OpenAI",
+    "roleTitle": "\tSoftware Engineer, ChatGPT for Work",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Seattle, WA",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767686751",
+    "companyName": "Nintendo",
+    "roleTitle": "Software Engineer I, Game Development (NST)",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Redmond, WA",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767712502",
+    "companyName": "IBM",
+    "roleTitle": "Entry Level Software Developer: 2025",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Austin, TX or Lowell, MA",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767734801",
+    "companyName": "Microsoft",
+    "roleTitle": "Software Engineer - Fullstack",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Atlanta, GA",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767754276",
+    "companyName": "Blue Origin",
+    "roleTitle": "Application Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Space Coast, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767778763",
+    "companyName": "Amentum",
+    "roleTitle": "Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Florida-Kennedy Space Center, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767802828",
+    "companyName": "Amazon",
+    "roleTitle": "Software Development Engineer 2025, AI/ML",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "New York, NY",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767819637",
+    "companyName": "Amazon",
+    "roleTitle": "Software Dev Engineer - Computer Science",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "New York, NY",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767833377",
+    "companyName": "Amazon",
+    "roleTitle": "Software Development Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "New York, NY",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767867847",
+    "companyName": "Sierra Nevada Corporation",
+    "roleTitle": "Software Engineer I (R0026099)",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Lone Tree, CO",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767880040",
+    "companyName": "Sierra Nevada Corporation",
+    "roleTitle": "Software Engineer I ( R0025531)",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Lone Tree, CO",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767901997",
+    "companyName": "RTX",
+    "roleTitle": "Software Engineer I - (Onsite)",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Colorado Springs, Colorado",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767923659",
+    "companyName": "Scientific Research Corporation",
+    "roleTitle": "Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Orlando, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767944662",
+    "companyName": "Axient",
+    "roleTitle": "Junior Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Melbourne, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767960282",
+    "companyName": "L3Harris Technologies",
+    "roleTitle": "Associate, Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Melbourne, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779767981502",
+    "companyName": "Tactical Air Support",
+    "roleTitle": "Junior Software Engineer - JAX",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Jacksonville, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768005138",
+    "companyName": "SpaceX",
+    "roleTitle": "Software Engineer, Launch Operations",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Cape Canaveral, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768027188",
+    "companyName": "RTX",
+    "roleTitle": "2025 Full time - Raytheon Software Engineer I (On-site)",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Tucson, Arizona",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768055131",
+    "companyName": "Jacobs",
+    "roleTitle": "Cybersecurity Professional II or Higher",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "\tFlorida-Kennedy Space Center, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768073815",
+    "companyName": "Jacobs",
+    "roleTitle": "Associate Launch Application Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "\tFlorida-Kennedy Space Center, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768086732",
+    "companyName": "Jacobs",
+    "roleTitle": "Software Engineer Entry",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "\tFlorida-Kennedy Space Center, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768111975",
+    "companyName": "Azure Summit",
+    "roleTitle": "586 - Junior Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Melbourne, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768133018",
+    "companyName": "Lockheed Martin",
+    "roleTitle": "Software Engineer - Early Career - Orlando, FL",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Orlando, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768147531",
+    "companyName": "Knight Federal Solutions",
+    "roleTitle": "Software Developer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Orlando, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768164083",
+    "companyName": "EA",
+    "roleTitle": "C++ Generalist Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Orlando, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768180290",
+    "companyName": "DiSTI",
+    "roleTitle": "Software Developer I",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Orlando, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768190038",
+    "companyName": "DiSTI",
+    "roleTitle": "Software Engineer I",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Orlando, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768210852",
+    "companyName": "ZelTech",
+    "roleTitle": "Software Engineer - Junior",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Melbourne. FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768231823",
+    "companyName": "AeroVironment",
+    "roleTitle": "Software Engineer (Apps) I",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Melbourne. FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768253009",
+    "companyName": "EA",
+    "roleTitle": "Gameplay Software Engineer - American Football",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Orlando, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768272937",
+    "companyName": "Blue Origin",
+    "roleTitle": "(Early Career) EGSE Software Development Engineer I - Lunar Permanence",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Melbourne. FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768290410",
+    "companyName": "EA",
+    "roleTitle": "C++ Game Modes Software Engineer - American Football",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Orlando, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "low",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779768523883",
+    "companyName": "Leidos",
+    "roleTitle": "Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Orlando, FL",
+    "workMode": "on-site",
+    "status": "rejected",
+    "priority": "medium",
+    "applicationDate": "2026-05-26",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1779914674025",
+    "companyName": "NHL - Utah Mammoth",
+    "roleTitle": "Full-Stack Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Sandy, UT",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "medium",
+    "applicationDate": "2026-05-27",
+    "interviewDates": [],
+    "tags": ["Sports"]
+  },
+  {
+    "id": "job-1780007354737",
+    "companyName": "McLaren Racing",
+    "roleTitle": "Software Engineer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Indianapolis, IN",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "medium",
+    "applicationDate": "2026-05-28",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1780032774033",
+    "companyName": "Oracle",
+    "roleTitle": "Software Developer",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Kansas City, MO or Nashville, TN or Orlando, FL",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "medium",
+    "applicationDate": "2026-05-29",
+    "interviewDates": [],
+    "tags": []
+  },
+  {
+    "id": "job-1780104556726",
+    "companyName": "Florida Polytechnic University",
+    "roleTitle": "DevOps Engineer I",
+    "salaryRange": {
+      "min": 0,
+      "max": 0,
+      "currency": "USD"
+    },
+    "location": "Lakeland, FL",
+    "workMode": "on-site",
+    "status": "applied",
+    "priority": "medium",
+    "applicationDate": "2026-05-30",
+    "interviewDates": [],
+    "tags": []
+  }
+]
