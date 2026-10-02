@@ -112,7 +112,7 @@
       },
       "location": "Memphis, TN",
       "workMode": "on-site",
-      "status": "applied",
+      "status": "rejected",
       "priority": "medium",
       "applicationDate": "2026-04-28",
       "interviewDates": [],
@@ -1767,8 +1767,8 @@
       },
       "location": "Kansas City, MO or Nashville, TN or Orlando, FL",
       "workMode": "on-site",
-      "status": "applied",
-      "priority": "medium",
+      "status": "rejected",
+      "priority": "low",
       "applicationDate": "2026-05-29",
       "interviewDates": [],
       "tags": []
@@ -1787,6 +1787,74 @@
       "status": "applied",
       "priority": "medium",
       "applicationDate": "2026-05-30",
+      "interviewDates": [],
+      "tags": []
+    },
+    {
+      "id": "job-1783113321045",
+      "companyName": "University of Central Florida",
+      "roleTitle": "Applications Programmer I",
+      "salaryRange": {
+        "min": 0,
+        "max": 0,
+        "currency": "USD"
+      },
+      "location": "Orlando, FL",
+      "workMode": "on-site",
+      "status": "applied",
+      "priority": "medium",
+      "applicationDate": "2026-07-03",
+      "interviewDates": [],
+      "tags": []
+    },
+    {
+      "id": "job-1783266175514",
+      "companyName": "Nintendo",
+      "roleTitle": "Technology Engineer",
+      "salaryRange": {
+        "min": 0,
+        "max": 0,
+        "currency": "USD"
+      },
+      "location": "Austin, TX",
+      "workMode": "on-site",
+      "status": "applied",
+      "priority": "medium",
+      "applicationDate": "2026-07-05",
+      "interviewDates": [],
+      "tags": []
+    },
+    {
+      "id": "job-1785358518158",
+      "companyName": "Lockheed Martin",
+      "roleTitle": "Software Engineer - Database/SQL",
+      "salaryRange": {
+        "min": 0,
+        "max": 0,
+        "currency": "USD"
+      },
+      "location": "Orlando, FL",
+      "workMode": "on-site",
+      "status": "applied",
+      "priority": "medium",
+      "applicationDate": "2026-07-29",
+      "interviewDates": [],
+      "tags": []
+    },
+    {
+      "id": "job-1785879353515",
+      "companyName": "USF",
+      "roleTitle": "Front-End Developer I",
+      "salaryRange": {
+        "min": 0,
+        "max": 0,
+        "currency": "USD"
+      },
+      "location": "Tampa, FL",
+      "workMode": "on-site",
+      "status": "applied",
+      "priority": "medium",
+      "applicationDate": "2026-08-04",
       "interviewDates": [],
       "tags": []
     }
