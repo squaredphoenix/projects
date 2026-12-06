@@ -1,0 +1,119 @@
+[
+  {
+    "team": "New York Yankees",
+    "abbreviation": "NYY",
+    "season": 2027,
+    "lineup": [
+      { "slot": "1", "pos": "DH", "name": "Ben Rice" },
+      { "slot": "2", "pos": "LF", "name": "Cody Bellinger" },
+      { "slot": "3", "pos": "RF", "name": "Aaron Judge" },
+      { "slot": "4", "pos": "1B", "name": "Luis Garcia Jr." },
+      { "slot": "5", "pos": "2B", "name": "Luis Arraez" },
+      { "slot": "5", "pos": "SS", "name": "George Lombard Jr." },
+      { "slot": "6", "pos": "CF", "name": "Spencer Jones" },
+      { "slot": "7", "pos": "C", "name": "Austin Wells" },
+      { "slot": "9", "pos": "3B", "name": "Ryan McMahon" }
+    ],
+    "bench": [
+      { "slot": "BN", "pos": "C", "name": "Ali Sánchez" },
+      { "slot": "BN", "pos": "DH", "name": "Giancarlo Stanton" },
+      { "slot": "BN", "pos": "INF", "name": "Anthony Volpe" },
+      { "slot": "BN", "pos": "OF", "name": "Heliot Ramos" }
+    ],
+    "rotation": [
+      { "slot": "SP1", "pos": "SP", "name": "Cam Schlittler" },
+      { "slot": "SP2", "pos": "SP", "name": "Max Fried" },
+      { "slot": "SP3", "pos": "SP", "name": "Gerrit Cole" },
+      { "slot": "SP4", "pos": "SP", "name": "Carlos Rodón" },
+      { "slot": "SP5", "pos": "SP", "name": "Will Warren" }
+    ],
+    "bullpen": [
+      { "slot": "CL", "pos": "RP", "name": "David Bednar" },
+      { "slot": "SU8", "pos": "RP", "name": "Brent Headrick" },
+      { "slot": "SU7", "pos": "RP", "name": "Jonathan Loáisiga" },
+      { "slot": "MID", "pos": "RP", "name": "Tim Hill" },
+      { "slot": "MID", "pos": "RP", "name": "Yerry De los Santos" },
+      { "slot": "MID", "pos": "RP", "name": "Brent Suter" },
+      { "slot": "MID", "pos": "RP", "name": "Ryan Weathers" },
+      { "slot": "LR", "pos": "RP", "name": "Clarke Schmidt" }
+    ]
+  },
+  {
+    "team": "Boston Red Sox",
+    "abbreviation": "BOS",
+    "season": 2027,
+    "lineup": [
+      { "slot": "1", "pos": "LF", "name": "Roman Anthony" },
+      { "slot": "2", "pos": "C", "name": "Adley Rutschman" },
+      { "slot": "3", "pos": "1B", "name": "Willson Contreras" },
+      { "slot": "4", "pos": "DH", "name": "Jake Bauers" },
+      { "slot": "5", "pos": "2B", "name": "Curit Mead" },
+      { "slot": "6", "pos": "RF", "name": "Wilyer Abreu" },
+      { "slot": "7", "pos": "CF", "name": "Ceddanne Rafaela" },
+      { "slot": "8", "pos": "3B", "name": "Caleb Durbin" },
+      { "slot": "9", "pos": "SS", "name": "Trevor Story" }
+    ],
+    "bench": [
+      { "slot": "BN", "pos": "C", "name": "Nick Fortes" },
+      { "slot": "BN", "pos": "INF/OF", "name": "Nick Sogard" },
+      { "slot": "BN", "pos": "OF", "name": "Jarren Duran" },
+      { "slot": "BN", "pos": "OF", "name": "Jahmai Jones" }
+    ],
+    "rotation": [
+      { "slot": "SP1", "pos": "SP", "name": "Garrett Crochet" },
+      { "slot": "SP2", "pos": "SP", "name": "Payton Tolle" },
+      { "slot": "SP3", "pos": "SP", "name": "Ranger Suarez" },
+      { "slot": "SP4", "pos": "SP", "name": "Jake Bennett" },
+      { "slot": "SP5", "pos": "SP", "name": "Brayan Bello" }
+    ],
+    "bullpen": [
+      { "slot": "CL", "pos": "RP", "name": "Arodis Chapman" },
+      { "slot": "SU8", "pos": "RP", "name": "Garrett Whitlock" },
+      { "slot": "SU7", "pos": "RP", "name": "Erik Miller" },
+      { "slot": "MID", "pos": "RP", "name": "Tyron Guerrero" },
+      { "slot": "MID", "pos": "RP", "name": "Justin Slaten" },
+      { "slot": "MID", "pos": "RP", "name": "Greg Weissert" },
+      { "slot": "MID", "pos": "RP", "name": "Jovani Moran" },
+      { "slot": "LR", "pos": "RP", "name": "Tanner Houck" }
+    ]
+  },
+  {
+    "team": "Blank",
+    "abbreviation": "",
+    "season": 2027,
+    "lineup": [
+      { "slot": "1", "pos": "", "name": "" },
+      { "slot": "2", "pos": "", "name": "" },
+      { "slot": "3", "pos": "", "name": "" },
+      { "slot": "4", "pos": "", "name": "" },
+      { "slot": "5", "pos": "", "name": "" },
+      { "slot": "6", "pos": "", "name": "" },
+      { "slot": "7", "pos": "", "name": "" },
+      { "slot": "8", "pos": "", "name": "" },
+      { "slot": "9", "pos": "", "name": "" }
+    ],
+    "bench": [
+      { "slot": "BN", "pos": "", "name": "" },
+      { "slot": "BN", "pos": "", "name": "" },
+      { "slot": "BN", "pos": "", "name": "" },
+      { "slot": "BN", "pos": "", "name": "" }
+    ],
+    "rotation": [
+      { "slot": "SP1", "pos": "SP", "name": "" },
+      { "slot": "SP2", "pos": "SP", "name": "" },
+      { "slot": "SP3", "pos": "SP", "name": "" },
+      { "slot": "SP4", "pos": "SP", "name": "" },
+      { "slot": "SP5", "pos": "SP", "name": "" }
+    ],
+    "bullpen": [
+      { "slot": "CL", "pos": "RP", "name": "" },
+      { "slot": "SU8", "pos": "RP", "name": "" },
+      { "slot": "SU7", "pos": "RP", "name": "" },
+      { "slot": "MID", "pos": "RP", "name": "" },
+      { "slot": "MID", "pos": "RP", "name": "" },
+      { "slot": "MID", "pos": "RP", "name": "" },
+      { "slot": "MID", "pos": "RP", "name": "" },
+      { "slot": "LR", "pos": "RP", "name": "" }
+    ]
+  }
+]

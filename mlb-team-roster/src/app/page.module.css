@@ -1,0 +1,169 @@
+/* ── Page shell ─────────────────────────────────────────── */
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #0d0d0f;
+  color: #e8e8e8;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+/* ── Main content area ───────────────────────────────────── */
+.main {
+  flex: 1;
+  padding: 2rem 0 4rem;
+}
+
+.container {
+  max-width: 1000px;
+}
+
+/* ── Team header ─────────────────────────────────────────── */
+.teamHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #2a2a2e;
+}
+
+.teamName {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #fff;
+  margin: 0 0 0.25rem;
+}
+
+.teamMeta {
+  font-size: 0.875rem;
+  color: #888;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.teamBadge {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #c9a84c;
+  letter-spacing: 0.05em;
+  border: 2px solid #c9a84c;
+  border-radius: 8px;
+  padding: 0.4rem 0.9rem;
+  opacity: 0.85;
+}
+
+/* ── Two-column grid ─────────────────────────────────────── */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+@media (max-width: 680px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.column {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ── Section card ────────────────────────────────────────── */
+.section {
+  background-color: #16161a;
+  border: 1px solid #2a2a2e;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid;
+  background-color: #1c1c21;
+}
+
+.sectionTitle {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #ccc;
+}
+
+.sectionCount {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #555;
+  background: #0d0d0f;
+  border-radius: 999px;
+  padding: 0.1rem 0.55rem;
+}
+
+/* ── Player rows ─────────────────────────────────────────── */
+.playerList {
+  padding: 0.4rem 0;
+}
+
+.playerRow {
+  display: grid;
+  grid-template-columns: 3rem 3.5rem 1fr;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  gap: 0.5rem;
+  border-bottom: 1px solid #1f1f24;
+  transition: background 0.15s;
+}
+
+.playerRow:last-child {
+  border-bottom: none;
+}
+
+.playerRow:hover {
+  background-color: #1f1f26;
+}
+
+.slot {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.pos {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #666;
+  background: #222228;
+  border-radius: 4px;
+  padding: 0.15rem 0.4rem;
+  text-align: center;
+  letter-spacing: 0.04em;
+}
+
+.name {
+  font-size: 0.925rem;
+  font-weight: 500;
+  color: #e0e0e0;
+}
+
+/* ── Navbar brand ────────────────────────────────────────── */
+.brand {
+  font-weight: 700;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.brandIcon {
+  font-size: 1.1rem;
+}

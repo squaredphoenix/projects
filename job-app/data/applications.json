@@ -1,0 +1,986 @@
+[
+  {
+    "companyName": "Nintendo",
+    "roleTitle": "Engineer, UX",
+    "location": "Redmond, WA",
+    "status": "Applied",
+    "applicationDate": "2026-05-22",
+    "id": "job-001"
+  },
+  {
+    "companyName": "Spurs Sports & Entertainment",
+    "roleTitle": "Jr. Software Engineer",
+    "location": "San Antonio, TX",
+    "status": "Applied",
+    "applicationDate": "2026-05-21",
+    "id": "job-1779756610090"
+  },
+  {
+    "companyName": "DataAnnotation",
+    "roleTitle": "AI Fixing",
+    "location": "Remote",
+    "status": "Applied",
+    "applicationDate": "2026-05-19",
+    "id": "job-1779756654267"
+  },
+  {
+    "companyName": "Highwire",
+    "roleTitle": "Software Engineer",
+    "location": "Boise, ID",
+    "status": "Rejected",
+    "applicationDate": "2026-04-28",
+    "id": "job-1779756774616"
+  },
+  {
+    "companyName": "RTX",
+    "roleTitle": "2026 Raytheon Full Time - Software Engineer I - (Onsite)",
+    "location": "Fort Wayne, IN",
+    "status": "Rejected",
+    "applicationDate": "2026-04-28",
+    "id": "job-1779756869125"
+  },
+  {
+    "companyName": "NBA - Memphis Grizzlies",
+    "roleTitle": "UI/UX Developer",
+    "location": "Memphis, TN",
+    "status": "Rejected",
+    "applicationDate": "2026-04-28",
+    "id": "job-1779757071664"
+  },
+  {
+    "companyName": "Garmin",
+    "roleTitle": ".NET Core Software Engineer 1",
+    "location": "Chandler, AZ",
+    "status": "Rejected",
+    "applicationDate": "2026-04-17",
+    "id": "job-1779757328318"
+  },
+  {
+    "companyName": "PlayStation Global",
+    "roleTitle": "Software Engineer I",
+    "location": "Madison, WI",
+    "status": "Rejected",
+    "applicationDate": "2026-03-30",
+    "id": "job-1779757383792"
+  },
+  {
+    "companyName": "Shoot Straight",
+    "roleTitle": "Web Developer",
+    "location": "Apopka, FL",
+    "status": "Applied",
+    "applicationDate": "2026-03-27",
+    "id": "job-1779757719204"
+  },
+  {
+    "companyName": "St. Louis Cardinals",
+    "roleTitle": "Application Developer",
+    "location": "St. Louis, MO",
+    "status": "Rejected",
+    "applicationDate": "2026-03-16",
+    "id": "job-1779760849882"
+  },
+  {
+    "companyName": "Lockheed Martin",
+    "roleTitle": "Software Engineer - Early Career",
+    "location": "Cape Canaveral-FL",
+    "status": "Rejected",
+    "applicationDate": "2026-02-16",
+    "id": "job-1779760896340"
+  },
+  {
+    "companyName": "Radiance Technologies",
+    "roleTitle": "Software Engineer (Web Applications/Data Platforms)",
+    "location": "Huntsville, AL",
+    "status": "Rejected",
+    "applicationDate": "2026-02-11",
+    "id": "job-1779761008073"
+  },
+  {
+    "companyName": "Metecs",
+    "roleTitle": "Junior Software Engineer",
+    "location": "Houston, TX",
+    "status": "Applied",
+    "applicationDate": "2026-02-03",
+    "id": "job-1779761048563"
+  },
+  {
+    "companyName": "Amentum",
+    "roleTitle": "Launch System Software Engineer",
+    "location": "Florida-Kennedy Space Center, FL",
+    "status": "Rejected",
+    "applicationDate": "2026-01-30",
+    "id": "job-1779761094148"
+  },
+  {
+    "companyName": "SpaceX",
+    "roleTitle": "Application Software Engineer",
+    "location": "Cape Canaveral, FL",
+    "status": "Rejected",
+    "applicationDate": "2025-10-01",
+    "id": "job-1779761135360"
+  },
+  {
+    "companyName": "Nintendo",
+    "roleTitle": "Tools Engineer (Retro Studios)",
+    "location": "Austin, TX",
+    "status": "Applied",
+    "applicationDate": "2026-01-27",
+    "id": "job-1779761174403"
+  },
+  {
+    "companyName": "Delta Air Lines",
+    "roleTitle": "Associate Software Development Engineer",
+    "location": "Atlanta, GA",
+    "status": "Applied",
+    "applicationDate": "2026-01-22",
+    "id": "job-1779761250776"
+  },
+  {
+    "companyName": "NIKE",
+    "roleTitle": "Software Engineer I",
+    "location": "Beaverton, OR",
+    "status": "Rejected",
+    "applicationDate": "2026-01-16",
+    "id": "job-1779761288914"
+  },
+  {
+    "companyName": "NetherRealm Studios (WB Games)",
+    "roleTitle": "Associate Software Engineer (Temporary)",
+    "location": "Chicago, IL",
+    "status": "Rejected",
+    "applicationDate": "2026-01-03",
+    "id": "job-1779761437373"
+  },
+  {
+    "companyName": "UF",
+    "roleTitle": "Junior Software Developer - Web & Mobile",
+    "location": "Gainesville, FL",
+    "status": "Rejected",
+    "applicationDate": "2026-01-03",
+    "id": "job-1779761469333"
+  },
+  {
+    "companyName": "Rovex Technologies Corporation",
+    "roleTitle": "Software Engineer - Robotics",
+    "location": "Gainesville, FL",
+    "status": "Applied",
+    "applicationDate": "2026-01-02",
+    "id": "job-1779761503318"
+  },
+  {
+    "companyName": "MLB",
+    "roleTitle": "Associate Software Engineer, Baseball Enterprise",
+    "location": "Boulder, CO",
+    "status": "Rejected",
+    "applicationDate": "2025-12-24",
+    "id": "job-1779761532183"
+  },
+  {
+    "companyName": "Mojang Studios",
+    "roleTitle": "Software Engineer, Minecraft",
+    "location": "Redmond, WA",
+    "status": "Rejected",
+    "applicationDate": "2025-12-18",
+    "id": "job-1779761562838"
+  },
+  {
+    "companyName": "Warner Bros. Discovery",
+    "roleTitle": "Associate Software Engineer",
+    "location": "New York City, NY or Atlanta, GA",
+    "status": "Rejected",
+    "applicationDate": "2025-12-17",
+    "id": "job-1779761589996"
+  },
+  {
+    "companyName": "Pokemon",
+    "roleTitle": "Associate Game Producer",
+    "location": "Bellevue, WA",
+    "status": "Rejected",
+    "applicationDate": "2025-12-12",
+    "id": "job-1779761614672"
+  },
+  {
+    "companyName": "Aspire",
+    "roleTitle": "Information System Developer",
+    "location": "Orlando, FL",
+    "status": "Applied",
+    "applicationDate": "2025-12-11",
+    "id": "job-1779761641709"
+  },
+  {
+    "companyName": "Nintendo",
+    "roleTitle": "Tools Engineer (Retro Studios) V1",
+    "location": "Austin, TX",
+    "status": "Applied",
+    "applicationDate": "2025-11-25",
+    "id": "job-1779761696685"
+  },
+  {
+    "companyName": "MTA",
+    "roleTitle": "Application Developer Analyst 1-5 - Java/GIS (TCU)",
+    "location": "New York City, NY",
+    "status": "Rejected",
+    "applicationDate": "2025-11-09",
+    "id": "job-1779761737403"
+  },
+  {
+    "companyName": "Rockstar Games",
+    "roleTitle": "Full Stack Developer",
+    "location": "New York City, NY",
+    "status": "Rejected",
+    "applicationDate": "2025-11-06",
+    "id": "job-1779761850434"
+  },
+  {
+    "companyName": "SpaceX",
+    "roleTitle": "Software Engineer (Starship Quality)",
+    "location": "Starbase, TX",
+    "status": "Rejected",
+    "applicationDate": "2025-11-06",
+    "id": "job-1779761872707"
+  },
+  {
+    "companyName": "FIRST RF",
+    "roleTitle": "Web Developer",
+    "location": "Boulder, CO",
+    "status": "Rejected",
+    "applicationDate": "2025-11-03",
+    "id": "job-1779761895118"
+  },
+  {
+    "companyName": "General Dynamics",
+    "roleTitle": "Software Engineer",
+    "location": "Orlando, FL",
+    "status": "Rejected",
+    "applicationDate": "2026-04-16",
+    "id": "job-1779761921737"
+  },
+  {
+    "companyName": "Leidos",
+    "roleTitle": "Junior Software Engineer",
+    "location": "Omaha, NE",
+    "status": "Rejected",
+    "applicationDate": "2025-10-11",
+    "id": "job-1779761946420"
+  },
+  {
+    "companyName": "Adobe",
+    "roleTitle": "Software Development Engineer (R160302)",
+    "location": "Lehi, UT",
+    "status": "Rejected",
+    "applicationDate": "2025-10-06",
+    "id": "job-1779761974636"
+  },
+  {
+    "companyName": "MLB",
+    "roleTitle": "Job Quality Assurance (Part-Time)",
+    "location": "New York, NY",
+    "status": "Applied",
+    "applicationDate": "2025-10-02",
+    "id": "job-1779762004798"
+  },
+  {
+    "companyName": "SpaceX",
+    "roleTitle": "Application Software Engineer",
+    "location": "Bastrop, TX",
+    "status": "Rejected",
+    "applicationDate": "2026-01-29",
+    "id": "job-1779762035122"
+  },
+  {
+    "companyName": "Bethesda Game Studios",
+    "roleTitle": "Build Programmer",
+    "location": "Rockville, MD or Austin, TX or Dallas, TX",
+    "status": "Rejected",
+    "applicationDate": "2026-05-26",
+    "id": "job-1779762094165"
+  },
+  {
+    "companyName": "Twitch",
+    "roleTitle": "Frontend Engineer I",
+    "location": "New York, NY",
+    "status": "Rejected",
+    "applicationDate": "2025-09-14",
+    "id": "job-1779762115023"
+  },
+  {
+    "companyName": "EA Sports",
+    "roleTitle": "Software Engineer - CRM",
+    "location": "Austin, TX",
+    "status": "Rejected",
+    "applicationDate": "2025-09-05",
+    "id": "job-1779762138817"
+  },
+  {
+    "companyName": "IBM",
+    "roleTitle": "Software Development Engineer 1",
+    "location": "Bellevue, WA",
+    "status": "Rejected",
+    "applicationDate": "2025-09-03",
+    "id": "job-1779762162934"
+  },
+  {
+    "companyName": "Warner Bros. Discovery",
+    "roleTitle": "Software Engineer",
+    "location": "Needham, MA",
+    "status": "Rejected",
+    "applicationDate": "2025-08-27",
+    "id": "job-1779762188187"
+  },
+  {
+    "companyName": "Rockstar Games",
+    "roleTitle": "Associate Software Engineer (C++)",
+    "location": "New York, NY",
+    "status": "Rejected",
+    "applicationDate": "2025-08-20",
+    "id": "job-1779762214861"
+  },
+  {
+    "companyName": "Blue Origin",
+    "roleTitle": "Software Development Engineer I – Early Career 2025 University Grad",
+    "location": "Florida-Kennedy Space Center, FL",
+    "status": "Rejected",
+    "applicationDate": "2025-08-07",
+    "id": "job-1779762235571"
+  },
+  {
+    "companyName": "Pokemon",
+    "roleTitle": "Software Development Engineer",
+    "location": "Bellevue, WA",
+    "status": "Applied",
+    "applicationDate": "2025-07-30",
+    "id": "job-1779762268261"
+  },
+  {
+    "companyName": "Lockheed Martin",
+    "roleTitle": "Software Engineer - Digital Tools & Engineering- Level 1",
+    "location": "Orlando, FL",
+    "status": "Rejected",
+    "applicationDate": "2025-07-25",
+    "id": "job-1779762299902"
+  },
+  {
+    "companyName": "AMD",
+    "roleTitle": "Full Stack Engineer -Software Infrastructure",
+    "location": "Austin, TX",
+    "status": "Applied",
+    "applicationDate": "2025-07-24",
+    "id": "job-1779762331080"
+  },
+  {
+    "companyName": "L3Harris Technologies",
+    "roleTitle": "Associate, Software Engineer",
+    "location": "Tulsa, OK",
+    "status": "Rejected",
+    "applicationDate": "2025-08-27",
+    "id": "job-1779762353992"
+  },
+  {
+    "companyName": "ZeniMax Media Inc. / Bethesda Game Studios / id Software",
+    "roleTitle": "Game Development Automation & Stability Engineer",
+    "location": "Richardson, TX",
+    "status": "Rejected",
+    "applicationDate": "2025-07-15",
+    "id": "job-1779762375981"
+  },
+  {
+    "companyName": "Epic Game",
+    "roleTitle": "Software Engineer, Developer Relations",
+    "location": "Cary, NC",
+    "status": "Applied",
+    "applicationDate": "2025-06-10",
+    "id": "job-1779762401679"
+  },
+  {
+    "companyName": "Nintendo",
+    "roleTitle": "Web QA Specialist",
+    "location": "Redmond, WA",
+    "status": "Rejected",
+    "applicationDate": "2025-06-10",
+    "id": "job-1779762427742"
+  },
+  {
+    "companyName": "Disney",
+    "roleTitle": "Software Engineer I",
+    "location": "Seattle, WA or New York, NY",
+    "status": "Rejected",
+    "applicationDate": "2025-06-02",
+    "id": "job-1779762453242"
+  },
+  {
+    "companyName": "Amazon",
+    "roleTitle": "Software Development Engineer",
+    "location": "Newark, NJ",
+    "status": "Rejected",
+    "applicationDate": "2025-06-01",
+    "id": "job-1779762476167"
+  },
+  {
+    "companyName": "ZeniMax Media Inc. / Bethesda Game Studios",
+    "roleTitle": "Associate Systems Designer",
+    "location": "Rockville, MD or Austin, TX or Dallas, TX",
+    "status": "Rejected",
+    "applicationDate": "2025-05-29",
+    "id": "job-1779762502958"
+  },
+  {
+    "companyName": "Northrop Grumman",
+    "roleTitle": "2025 Associate Software Engineer",
+    "location": "Orlando, FL",
+    "status": "Rejected",
+    "applicationDate": "2025-05-16",
+    "id": "job-1779762550027"
+  },
+  {
+    "companyName": "Wizards of the Coast",
+    "roleTitle": "Software Development Engineer - Arena Content Engineering",
+    "location": "Renton, WA",
+    "status": "Rejected",
+    "applicationDate": "2025-05-13",
+    "id": "job-1779762570687"
+  },
+  {
+    "companyName": "DoorDash",
+    "roleTitle": "Software Engineer, Frontend (All Teams)",
+    "location": "New York, NY",
+    "status": "Rejected",
+    "applicationDate": "2025-05-09",
+    "id": "job-1779762592941"
+  },
+  {
+    "companyName": "PlayStation Global",
+    "roleTitle": "Software Engineer",
+    "location": "Madison, WI",
+    "status": "Rejected",
+    "applicationDate": "2025-05-06",
+    "id": "job-1779762615052"
+  },
+  {
+    "companyName": "Adobe",
+    "roleTitle": "2025 University Graduate - Software Engineer (R148217)",
+    "location": "New York, NY",
+    "status": "Rejected",
+    "applicationDate": "2025-04-30",
+    "id": "job-1779762634847"
+  },
+  {
+    "companyName": "Twitch",
+    "roleTitle": "Software Engineer 1",
+    "location": "Seattle, WA",
+    "status": "Rejected",
+    "applicationDate": "2025-04-29",
+    "id": "job-1779767342071"
+  },
+  {
+    "companyName": "Spotify",
+    "roleTitle": "Backend Engineer",
+    "location": "New York, NY",
+    "status": "Rejected",
+    "applicationDate": "2025-04-09",
+    "id": "job-1779767424377"
+  },
+  {
+    "companyName": "Spotify",
+    "roleTitle": "Data Engineer",
+    "location": "New York, NY",
+    "status": "Rejected",
+    "applicationDate": "2025-04-09",
+    "id": "job-1779767446739"
+  },
+  {
+    "companyName": "Saronic",
+    "roleTitle": "Full Stack Engineer",
+    "location": "Austin, TX",
+    "status": "Applied",
+    "applicationDate": "2026-05-26",
+    "id": "job-1779767473954"
+  },
+  {
+    "companyName": "Aspyr Media",
+    "roleTitle": "Associate 1 Software Engineer",
+    "location": "Austin, TX",
+    "status": "Rejected",
+    "applicationDate": "2025-04-03",
+    "id": "job-1779767492064"
+  },
+  {
+    "companyName": "SAIC",
+    "roleTitle": "DevSecOps Engineer Associate",
+    "location": "Omaha, NE",
+    "status": "Rejected",
+    "applicationDate": "2025-04-03",
+    "id": "job-1779767518197"
+  },
+  {
+    "companyName": "Amazon",
+    "roleTitle": "Front-End Engineer I",
+    "location": "Seattle, WA",
+    "status": "Rejected",
+    "applicationDate": "2025-03-05",
+    "id": "job-1779767616770"
+  },
+  {
+    "companyName": "SpaceX",
+    "roleTitle": "Backend Software Engineer",
+    "location": "Redmond, WA",
+    "status": "Rejected",
+    "applicationDate": "2025-03-01",
+    "id": "job-1779767639912"
+  },
+  {
+    "companyName": "OpenAI",
+    "roleTitle": "Software Engineer, ChatGPT for Work",
+    "location": "Seattle, WA",
+    "status": "Rejected",
+    "applicationDate": "2025-02-27",
+    "id": "job-1779767661760"
+  },
+  {
+    "companyName": "Nintendo",
+    "roleTitle": "Software Engineer I, Game Development (NST)",
+    "location": "Redmond, WA",
+    "status": "Rejected",
+    "applicationDate": "2025-02-20",
+    "id": "job-1779767686751"
+  },
+  {
+    "companyName": "IBM",
+    "roleTitle": "Entry Level Software Developer: 2025",
+    "location": "Austin, TX or Lowell, MA",
+    "status": "Rejected",
+    "applicationDate": "2025-02-05",
+    "id": "job-1779767712502"
+  },
+  {
+    "companyName": "Microsoft",
+    "roleTitle": "Software Engineer - Fullstack",
+    "location": "Atlanta, GA",
+    "status": "Rejected",
+    "applicationDate": "2025-04-22",
+    "id": "job-1779767734801"
+  },
+  {
+    "companyName": "Blue Origin",
+    "roleTitle": "Application Engineer",
+    "location": "Space Coast, FL",
+    "status": "Rejected",
+    "applicationDate": "2025-01-29",
+    "id": "job-1779767754276"
+  },
+  {
+    "companyName": "Amentum",
+    "roleTitle": "Software Engineer",
+    "location": "Florida-Kennedy Space Center, FL",
+    "status": "Rejected",
+    "applicationDate": "2025-01-08",
+    "id": "job-1779767778763"
+  },
+  {
+    "companyName": "Amazon",
+    "roleTitle": "Software Development Engineer 2025, AI/ML",
+    "location": "Seattle, WA",
+    "status": "Rejected",
+    "applicationDate": "2024-12-16",
+    "id": "job-1779767802828"
+  },
+  {
+    "companyName": "Amazon",
+    "roleTitle": "Software Dev Engineer - Computer Science",
+    "location": "Seattle, WA",
+    "status": "Rejected",
+    "applicationDate": "2024-12-16",
+    "id": "job-1779767819637"
+  },
+  {
+    "companyName": "Amazon",
+    "roleTitle": "Software Development Engineer",
+    "location": "Seattle, WA",
+    "status": "Rejected",
+    "applicationDate": "2024-12-12",
+    "id": "job-1779767833377"
+  },
+  {
+    "companyName": "Sierra Nevada Corporation",
+    "roleTitle": "Software Engineer I (R0026099)",
+    "location": "Lone Tree, CO",
+    "status": "Rejected",
+    "applicationDate": "2024-11-21",
+    "id": "job-1779767867847"
+  },
+  {
+    "companyName": "Sierra Nevada Corporation",
+    "roleTitle": "Software Engineer I ( R0025531)",
+    "location": "Lone Tree, CO",
+    "status": "Rejected",
+    "applicationDate": "2024-11-21",
+    "id": "job-1779767880040"
+  },
+  {
+    "companyName": "RTX",
+    "roleTitle": "Software Engineer I - (Onsite)",
+    "location": "Colorado Springs, Colorado",
+    "status": "Rejected",
+    "applicationDate": "2024-11-18",
+    "id": "job-1779767901997"
+  },
+  {
+    "companyName": "Scientific Research Corporation",
+    "roleTitle": "Software Engineer",
+    "location": "Orlando, FL",
+    "status": "Rejected",
+    "applicationDate": "2024-10-31",
+    "id": "job-1779767923659"
+  },
+  {
+    "companyName": "Axient",
+    "roleTitle": "Junior Software Engineer",
+    "location": "Melbourne, FL",
+    "status": "Rejected",
+    "applicationDate": "2024-10-16",
+    "id": "job-1779767944662"
+  },
+  {
+    "companyName": "L3Harris Technologies",
+    "roleTitle": "Associate, Software Engineer",
+    "location": "Palm Bay, FL",
+    "status": "Rejected",
+    "applicationDate": "2025-01-13",
+    "id": "job-1779767960282"
+  },
+  {
+    "companyName": "Tactical Air Support",
+    "roleTitle": "Junior Software Engineer - JAX",
+    "location": "Jacksonville, FL",
+    "status": "Rejected",
+    "applicationDate": "2024-10-09",
+    "id": "job-1779767981502"
+  },
+  {
+    "companyName": "SpaceX",
+    "roleTitle": "Software Engineer, Launch Operations",
+    "location": "Cape Canaveral, FL",
+    "status": "Rejected",
+    "applicationDate": "2024-10-03",
+    "id": "job-1779768005138"
+  },
+  {
+    "companyName": "RTX",
+    "roleTitle": "2025 Full time - Raytheon Software Engineer I (On-site)",
+    "location": "Tucson, Arizona",
+    "status": "Rejected",
+    "applicationDate": "2024-09-14",
+    "id": "job-1779768027188"
+  },
+  {
+    "companyName": "Jacobs",
+    "roleTitle": "Cybersecurity Professional II or Higher",
+    "location": "Florida-Kennedy Space Center, FL",
+    "status": "Rejected",
+    "applicationDate": "2024-09-10",
+    "id": "job-1779768055131"
+  },
+  {
+    "companyName": "Jacobs",
+    "roleTitle": "Associate Launch Application Software Engineer",
+    "location": "Florida-Kennedy Space Center, FL",
+    "status": "Rejected",
+    "applicationDate": "2024-09-10",
+    "id": "job-1779768073815"
+  },
+  {
+    "companyName": "Jacobs",
+    "roleTitle": "Software Engineer Entry",
+    "location": "Florida-Kennedy Space Center, FL",
+    "status": "Rejected",
+    "applicationDate": "2024-09-05",
+    "id": "job-1779768086732"
+  },
+  {
+    "companyName": "Azure Summit",
+    "roleTitle": "586 - Junior Software Engineer",
+    "location": "Melbourne, FL",
+    "status": "Rejected",
+    "applicationDate": "2024-08-20",
+    "id": "job-1779768111975"
+  },
+  {
+    "companyName": "Lockheed Martin",
+    "roleTitle": "Software Engineer - Early Career - Orlando, FL",
+    "location": "Orlando, FL",
+    "status": "Rejected",
+    "applicationDate": "2024-08-12",
+    "id": "job-1779768133018"
+  },
+  {
+    "companyName": "Knight Federal Solutions",
+    "roleTitle": "Software Developer",
+    "location": "Orlando, FL",
+    "status": "Rejected",
+    "applicationDate": "2024-08-05",
+    "id": "job-1779768147531"
+  },
+  {
+    "companyName": "EA Sports",
+    "roleTitle": "Software Engineer",
+    "location": "Madrid, ES",
+    "status": "Rejected",
+    "applicationDate": "2024-10-26",
+    "id": "job-1779768164083"
+  },
+  {
+    "companyName": "DiSTI",
+    "roleTitle": "Software Developer I",
+    "location": "Orlando, FL",
+    "status": "Rejected",
+    "applicationDate": "2024-07-23",
+    "id": "job-1779768180290"
+  },
+  {
+    "companyName": "DiSTI",
+    "roleTitle": "Software Engineer I",
+    "location": "Orlando, FL",
+    "status": "Rejected",
+    "applicationDate": "2024-07-23",
+    "id": "job-1779768190038"
+  },
+  {
+    "companyName": "ZelTech",
+    "roleTitle": "Software Engineer - Junior",
+    "location": "Melbourne. FL",
+    "status": "Rejected",
+    "applicationDate": "2026-06-18",
+    "id": "job-1779768210852"
+  },
+  {
+    "companyName": "AeroVironment",
+    "roleTitle": "Software Engineer (Apps) I",
+    "location": "Melbourne. FL",
+    "status": "Rejected",
+    "applicationDate": "2024-06-06",
+    "id": "job-1779768231823"
+  },
+  {
+    "companyName": "EA Sports",
+    "roleTitle": "Gameplay Software Engineer - American Football",
+    "location": "Orlando, FL",
+    "status": "Rejected",
+    "applicationDate": "2024-10-26",
+    "id": "job-1779768253009"
+  },
+  {
+    "companyName": "Blue Origin",
+    "roleTitle": "(Early Career) EGSE Software Development Engineer I - Lunar Permanence",
+    "location": "Melbourne. FL",
+    "status": "Rejected",
+    "applicationDate": "2024-05-29",
+    "id": "job-1779768272937"
+  },
+  {
+    "companyName": "Leidos",
+    "roleTitle": "Software Engineer",
+    "location": "Orlando, FL",
+    "status": "Rejected",
+    "applicationDate": "2025-12-04",
+    "id": "job-1779768523883"
+  },
+  {
+    "companyName": "NHL - Utah Mammoth",
+    "roleTitle": "Full-Stack Software Engineer",
+    "location": "Sandy, UT",
+    "status": "Rejected",
+    "applicationDate": "2026-05-27",
+    "id": "job-1779914674025"
+  },
+  {
+    "companyName": "McLaren Racing",
+    "roleTitle": "Software Engineer",
+    "location": "Indianapolis, IN",
+    "status": "Applied",
+    "applicationDate": "2026-05-28",
+    "id": "job-1780007354737"
+  },
+  {
+    "companyName": "Oracle",
+    "roleTitle": "Software Developer",
+    "location": "Kansas City, MO or Nashville, TN or Orlando, FL",
+    "status": "Rejected",
+    "applicationDate": "2026-06-09",
+    "id": "job-1780032774033"
+  },
+  {
+    "companyName": "FPU",
+    "roleTitle": "DevOps Engineer I",
+    "location": "Lakeland, FL",
+    "status": "Rejected",
+    "applicationDate": "2026-05-29",
+    "id": "job-1780104556726"
+  },
+  {
+    "companyName": "UCF",
+    "roleTitle": "Applications Programmer I",
+    "location": "Orlando, FL",
+    "status": "Applied",
+    "applicationDate": "2026-07-03",
+    "id": "job-1783113321045"
+  },
+  {
+    "companyName": "Nintendo",
+    "roleTitle": "Technology Engineer",
+    "location": "Austin, TX",
+    "status": "Applied",
+    "applicationDate": "2026-07-05",
+    "id": "job-1783266175514"
+  },
+  {
+    "companyName": "Lockheed Martin",
+    "roleTitle": "Software Engineer - Database/SQL",
+    "location": "Orlando, FL",
+    "status": "Rejected",
+    "applicationDate": "2026-07-29",
+    "id": "job-1785358518158"
+  },
+  {
+    "companyName": "USF",
+    "roleTitle": "Front-End Developer I",
+    "location": "Tampa, FL",
+    "status": "Rejected",
+    "applicationDate": "2026-08-04",
+    "id": "job-1785879353515"
+  },
+  {
+    "companyName": "Disney",
+    "roleTitle": "Software Engineer",
+    "location": "Orlando, FL",
+    "status": "Rejected",
+    "applicationDate": "2026-10-04",
+    "id": "job-1785879353516"
+  },
+  {
+    "companyName": "Lockheed Martin",
+    "roleTitle": "Software Engineer Asc - Early Career",
+    "location": "Orlando, FL",
+    "status": "Rejected",
+    "applicationDate": "2026-10-07",
+    "id": "job-1791401532923"
+  },
+  {
+    "companyName": "milwaukee brewers",
+    "roleTitle": "Associate – Baseball Systems",
+    "location": "milwaukee, WI",
+    "status": "Rejected",
+    "applicationDate": "2026-10-07",
+    "id": "job-1791405190372"
+  },
+  {
+    "companyName": "Arizona Diamondbacks",
+    "roleTitle": "Data Architect I",
+    "location": "Phoenix, AZ",
+    "status": "Rejected",
+    "applicationDate": "2026-10-08",
+    "id": "job-1791489681113"
+  },
+  {
+    "companyName": "Live Events and Pyrotecnico",
+    "roleTitle": "AI Developer",
+    "location": "New Castle, PA; Dallas, TX; Atlanta, GA; Nashville, TN; Orlando, FL",
+    "status": "Applied",
+    "applicationDate": "2026-10-08",
+    "id": "job-1791494709735"
+  },
+  {
+    "companyName": "Pittsburgh Pirates",
+    "roleTitle": "Software Engineer",
+    "location": "Pittsburgh, PA",
+    "status": "Applied",
+    "applicationDate": "2026-10-19",
+    "id": "job-1791494709736"
+  },
+  {
+    "companyName": "EA Sports",
+    "roleTitle": "EA Sports Academy - Software Engineer",
+    "location": "Orlando, FL",
+    "status": "Applied",
+    "applicationDate": "2026-10-20",
+    "id": "job-1791494709737"
+  },
+  {
+    "companyName": "Amazon",
+    "roleTitle": "Software Development Engineer, Early Career - 2027 (US)",
+    "location": "Seattle, WA",
+    "status": "Rejected",
+    "applicationDate": "2026-10-20",
+    "id": "job-1791494709738"
+  },
+  {
+    "companyName": "SpaceX",
+    "roleTitle": "Application Software Engineer",
+    "location": "Cape Canaveral, FL",
+    "status": "Rejected",
+    "applicationDate": "2026-10-29",
+    "id": "job-1793825849609"
+  },
+  {
+    "companyName": "Amazon",
+    "roleTitle": "Software Development Engineer, Early Career",
+    "location": "Cambridge, MA",
+    "status": "Rejected",
+    "applicationDate": "2026-10-29",
+    "id": "job-1793829062937"
+  },
+  {
+    "companyName": "Amazon",
+    "roleTitle": "Software Development Engineer",
+    "location": "Newwark, NJ",
+    "status": "Rejected",
+    "applicationDate": "2026-11-04",
+    "id": "job-1793829096794"
+  },
+  {
+    "companyName": "Amazon",
+    "roleTitle": "Software Development Engineer (Database) Early Career- 2027 (US)",
+    "location": "Seattle, WA",
+    "status": "Rejected",
+    "applicationDate": "2026-11-03",
+    "id": "job-1793829121538"
+  },
+  {
+    "companyName": "Newport News Shipbuilding, A Division of HII",
+    "roleTitle": "ENGINEER SOFTWARE 1",
+    "location": "Newport News, VA",
+    "status": "Applied",
+    "applicationDate": "2026-11-02",
+    "id": "job-1793832124387"
+  },
+  {
+    "companyName": "Amazon",
+    "roleTitle": "Software Development Engineer (Embedded Systems) Early Career - 2027 (US) (ID: 10595839)",
+    "location": "Seattle, WA",
+    "status": "Rejected",
+    "applicationDate": "2026-11-10",
+    "id": "job-1794365819482"
+  },
+  {
+    "companyName": "Lockheed Martin",
+    "roleTitle": "Software Engineer - Early Career",
+    "location": "Orlando, FL",
+    "status": "Rejected",
+    "applicationDate": "2026-11-14",
+    "id": "job-1794699356737"
+  },
+  {
+    "companyName": "Pokemon",
+    "roleTitle": "Game Systems Designer",
+    "location": "Bellevue, WA",
+    "status": "Applied",
+    "applicationDate": "2026-11-16",
+    "id": "job-1794871577847"
+  },
+  {
+    "companyName": "Tampa Bay Lightning",
+    "roleTitle": "Software Engineer I",
+    "location": "Tampa, FL",
+    "status": "Applied",
+    "applicationDate": "2026-11-28",
+    "id": "job-1795909210989"
+  }
+]
