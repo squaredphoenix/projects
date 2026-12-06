@@ -1,0 +1,47 @@
+[
+    {
+        "dex_number": "#007",
+        "name": "Squirtle",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null,
+        "locations": {
+            "Let's Go Pikachu": "Routes 3 and 4 (Kantonian Form)\nTrade Kantonian Sandshrew in Celadon City (Alolan Form)",
+            "Let's Go Eevee": "Trade",
+            "SwSh": "TradeVersion 1.2.0+",
+            "Expansion Pass": {
+                "Kantonian Form": {
+                    "Isle of Armor": ["Warm-Up Tunnel", "Challenge Beach", "Courageous Cavern (Max Raid Battle)"]
+                },
+                "Alolan Form": {
+                    "Isle of Armor": ["Reward for finding at least 30 Alolan Diglett"]
+                }
+            },
+            "Brilliant Diamond": "Trade (Kantonian Form)\nUnobtainable (Alolan Form)",
+            "Shining Pearl": "Grand Underground - Spacious Cave, Rocky Cave, Sandsear Cave, Big Bluff Cavern (After obtaining the National Pokédex) (Kantonian Form)\nUnobtainable (Alolan Form)",
+            "Legends: Arceus": "Unobtainable",
+            "ScVi": "TradeVersion 2.0.1+",
+            "Scarlet - The Hidden Treasure of Area Zero": {
+                "Kantonian Form": {
+                    "Teal Mask": ["Reveler's Road", "Oni Mountain", "Wistful Fields", "Paradise Barrens", "Kitakami Wilds"],
+                    "Other": ["Tera Raid Battles (1★, 3★)"]
+                },
+                "Alolan Form": {
+                    "Other": ["Union Circle", "Tera Raid Battle Search (3★)"]
+                }
+            },
+            "Violet - The Hidden Treasure of Area Zero": {
+                "Kantonian Form": {
+                    "Teal Mask": ["Reveler's Road", "Oni Mountain", "Wistful Fields", "Paradise Barrens", "Kitakami Wilds"],
+                    "Other": ["Tera Raid Battles (1★, 3★)"]
+                },
+                "Alolan Form": {
+                    "Indigo Disk": ["Chargestone Cavern", "Polar Biome"],
+                    "Other": ["Tera Raid Battles (3★)"]
+                }
+            },
+            "Legends: Z-A": "Unobtainable"
+        }
+    }
+]

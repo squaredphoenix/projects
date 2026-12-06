@@ -1,0 +1,26 @@
+[
+    {
+        "dex_number": "#007",
+        "name": "Squirtle",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null,
+        "locations": {
+            "Let's Go Pikachu": "Routes 3 and 4 (Kantonian Form)\nTrade Kantonian Sandshrew in Celadon City (Alolan Form)",
+            "Let's Go Eevee": "Trade",
+            "SwSh": "TradeVersion 1.2.0+",
+            "Brilliant Diamond": "Trade (Kantonian Form)\nUnobtainable (Alolan Form)",
+            "Shining Pearl": "Grand Underground - Spacious Cave, Rocky Cave, Sandsear Cave, Big Bluff Cavern (After obtaining the National Pokédex) (Kantonian Form)\nUnobtainable (Alolan Form)",
+            "Legends: Arceus": "Unobtainable",
+            "ScVi": "TradeVersion 2.0.1+",
+            "Legends: Z-A": "Unobtainable",
+            "Isle of Armor": "Challenge Beach, Courageous Cavern (Max Raid Battle), Warm-Up Tunnel (Kantonian Form)\nReward for finding at least 30 Alolan Diglett (Alolan Form)",
+            "Teal Mask": "Kitakami Wilds, Oni Mountain, Paradise Barrens, Reveler's Road, Wistful Fields (Kantonian Form)",
+            "Other": "Tera Raid Battles (1★, 3★) (Kantonian Form)",
+            "Scarlet - other": "Tera Raid Battle Search (3★), Union Circle (Alolan Form)",
+            "Violet - Indigo Disk": "Chargestone Cavern, Polar Biome (Alolan Form)",
+            "Violet - other": "Tera Raid Battles (3★) (Alolan Form)"
+        }
+    }
+]

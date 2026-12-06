@@ -1,0 +1,508 @@
+=========================================
+  POKÉMON MAINLINE TEAM BUILDER EXPORT   
+=========================================
+
+=== [Red / Blue / Yellow] ===
+
+Blastoise
+Level: 100
+
+Ninetales
+Level: 100
+
+Nidoking
+Level: 100
+
+Jolteon
+Level: 100
+
+Pidgeot
+Level: 100
+
+Hitmonchan
+Level: 100
+
+
+=== [Gold / Silver / Crystal] ===
+
+Typhlosion
+Level: 100
+
+Ampharos
+Level: 100
+
+Crobat
+Level: 100
+
+Umbreon
+Level: 100
+
+Quagsire
+Level: 100
+
+Forretress
+Level: 100
+
+
+=== [Ruby / Sapphire / Emerald] ===
+
+Blaziken
+Ability: Blaze
+Level: 100
+Hardy Nature
+
+Walrein
+Ability: Thick Fat
+Level: 100
+Hardy Nature
+
+Beautifly
+Ability: Swarm
+Level: 100
+Hardy Nature
+
+Flygon
+Ability: Levitate
+Level: 100
+Hardy Nature
+
+Cacturne
+Ability: Sand Veil
+Level: 100
+Hardy Nature
+
+Dusclops
+Ability: Pressure
+Level: 100
+Hardy Nature
+
+
+=== [FireRed / LeafGreen] ===
+
+Charizard
+Ability: Blaze
+Level: 100
+Hardy Nature
+
+Lapras
+Ability: Water Absorb
+Level: 100
+Hardy Nature
+
+Vileplume
+Ability: Chlorophyll
+Level: 100
+Hardy Nature
+
+Marowak
+Ability: Rock Head
+Level: 100
+Hardy Nature
+
+Scyther
+Ability: Swarm
+Level: 100
+Hardy Nature
+
+Gengar
+Ability: Cursed Body
+Level: 100
+Hardy Nature
+
+
+=== [Diamond / Pearl / Platinum] ===
+
+Infernape
+Ability: Blaze
+Level: 100
+Hardy Nature
+
+Yanmega
+Ability: Speed Boost
+Level: 100
+Hardy Nature
+
+Gastrodon
+Ability: Sticky Hold
+Level: 100
+Hardy Nature
+
+Luxray
+Ability: Rivalry
+Level: 100
+Hardy Nature
+
+Froslass
+Ability: Snow Cloak
+Level: 100
+Hardy Nature
+
+Roserade
+Ability: Natural Cure
+Level: 100
+Hardy Nature
+
+
+=== [HeartGold / SoulSilver] ===
+
+Typhlosion
+Ability: Blaze
+Level: 100
+Hardy Nature
+
+Kingdra
+Ability: Swift Swim
+Level: 100
+Hardy Nature
+
+Mamoswine
+Ability: Oblivious
+Level: 100
+Hardy Nature
+
+Heracross
+Ability: Swarm
+Level: 100
+Hardy Nature
+
+Honchkrow
+Ability: Insomnia
+Level: 100
+Hardy Nature
+
+Ampharos
+Ability: Static
+Level: 100
+Hardy Nature
+
+
+=== [Black / White] ===
+
+Emboar
+Ability: Blaze
+Level: 100
+Hardy Nature
+
+Krookodile
+Ability: Intimidate
+Level: 100
+Hardy Nature
+
+Galvantula
+Ability: Compound Eyes
+Level: 100
+Hardy Nature
+
+Swanna
+Ability: Keen Eye
+Level: 100
+Hardy Nature
+
+Haxorus
+Ability: Rivalry
+Level: 100
+Hardy Nature
+
+Sawsbuck
+Ability: Chlorophyll
+Level: 100
+Hardy Nature
+
+
+=== [Black 2 / White 2] ===
+
+Samurott
+Ability: Torrent
+Level: 100
+Hardy Nature
+
+Chandelure
+Ability: Flash Fire
+Level: 100
+Hardy Nature
+
+Leavanny
+Ability: Swarm
+Level: 100
+Hardy Nature
+
+Magnezone
+Ability: Magnet Pull
+Level: 100
+Hardy Nature
+
+Flygon
+Ability: Levitate
+Level: 100
+Hardy Nature
+
+Espeon
+Ability: Synchronize
+Level: 100
+Hardy Nature
+
+
+=== [X / Y] ===
+
+Delphox
+Ability: Blaze
+Level: 100
+Hardy Nature
+
+Blastoise
+Ability: Torrent
+Level: 100
+Hardy Nature
+
+Dragalge
+Ability: Poison Point
+Level: 100
+Hardy Nature
+
+Sylveon
+Ability: Cute Charm
+Level: 100
+Hardy Nature
+
+Heliolisk
+Ability: Dry Skin
+Level: 100
+Hardy Nature
+
+Aegislash Shield
+Ability: Stance Change
+Level: 100
+Hardy Nature
+
+
+=== [Omega Ruby / Alpha Sapphire] ===
+
+Swampert
+Ability: Torrent
+Level: 100
+Hardy Nature
+
+Breloom
+Ability: Effect Spore
+Level: 100
+Hardy Nature
+
+Altaria
+Ability: Natural Cure
+Level: 100
+Hardy Nature
+
+Banette
+Ability: Insomnia
+Level: 100
+Hardy Nature
+
+Aggron
+Ability: Sturdy
+Level: 100
+Hardy Nature
+
+Gardevoir
+Ability: Synchronize
+Level: 100
+Hardy Nature
+
+
+=== [Sun / Moon] ===
+
+Incineroar
+Ability: Blaze
+Level: 100
+Hardy Nature
+
+Vikavolt
+Ability: Levitate
+Level: 100
+Hardy Nature
+
+Toucannon
+Ability: Keen Eye
+Level: 100
+Hardy Nature
+
+Toxapex
+Ability: Merciless
+Level: 100
+Hardy Nature
+
+Palossand
+Ability: Water Compaction
+Level: 100
+Hardy Nature
+
+Ninetales Alola
+Ability: Snow Cloak
+Level: 100
+Hardy Nature
+
+
+=== [Ultra Sun / Ultra Moon] ===
+
+Decidueye
+Ability: Overgrow
+Level: 100
+Hardy Nature
+
+Araquanid
+Ability: Water Bubble
+Level: 100
+Hardy Nature
+
+Mudsdale
+Ability: Own Tempo
+Level: 100
+Hardy Nature
+
+Ninetales Alola
+Ability: Snow Cloak
+Level: 100
+Hardy Nature
+
+Naganadel
+Ability: Beast Boost
+Level: 100
+Hardy Nature
+
+Lycanroc Midday
+Ability: Keen Eye
+Level: 100
+Hardy Nature
+
+
+=== [Let's Go Pikachu / Eevee] ===
+
+Pikachu
+Ability: Static
+Level: 100
+Hardy Nature
+
+Nidoking
+Ability: Poison Point
+Level: 100
+Hardy Nature
+
+Pinsir
+Ability: Hyper Cutter
+Level: 100
+Hardy Nature
+
+Lapras
+Ability: Water Absorb
+Level: 100
+Hardy Nature
+
+Arcanine
+Ability: Intimidate
+Level: 100
+Hardy Nature
+
+Clefable
+Ability: Cute Charm
+Level: 100
+Hardy Nature
+
+
+=== [Sword / Shield] ===
+
+Cinderace
+Ability: Blaze
+Level: 100
+Hardy Nature
+
+Corviknight
+Ability: Pressure
+Level: 100
+Hardy Nature
+
+Toxtricity Amped
+Ability: Punk Rock
+Level: 100
+Hardy Nature
+
+Dragapult
+Ability: Clear Body
+Level: 100
+Hardy Nature
+
+Barraskewda
+Ability: Swift Swim
+Level: 100
+Hardy Nature
+
+Hatterene
+Ability: Healer
+Level: 100
+Hardy Nature
+
+
+=== [Brilliant Diamond / Shining Pearl] ===
+
+Infernape
+Ability: Blaze
+Level: 100
+Hardy Nature
+
+Garchomp
+Ability: Sand Veil
+Level: 100
+Hardy Nature
+
+Drapion
+Ability: Battle Armor
+Level: 100
+Hardy Nature
+
+Vespiquen
+Ability: Pressure
+Level: 100
+Hardy Nature
+
+Abomasnow
+Ability: Snow Warning
+Level: 100
+Hardy Nature
+
+Mismagius
+Ability: Levitate
+Level: 100
+Hardy Nature
+
+
+=== [Scarlet / Violet] ===
+
+Skeledirge
+Ability: Blaze
+Level: 100
+Hardy Nature
+
+Clodsire
+Ability: Poison Point
+Level: 100
+Hardy Nature
+
+Garganacl
+Ability: Purifying Salt
+Level: 100
+Hardy Nature
+
+Baxcalibur
+Ability: Thermal Exchange
+Level: 100
+Hardy Nature
+
+Kilowattrel
+Ability: Wind Power
+Level: 100
+Hardy Nature
+
+Tinkaton
+Ability: Mold Breaker
+Level: 100
+Hardy Nature
+
+

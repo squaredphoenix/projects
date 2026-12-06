@@ -1,0 +1,68 @@
+The Legend of Zelda Ocarina of Time Remake - 
+    1.Kokiri Forest
+        A.child
+            hidden holes 0/1
+            gold skulltulas 0/1
+            treasure chests 0/5
+        B.adult
+
+    2.Great Deku Tree
+        A.child
+            Completed Events 0/1
+            Gold Skulltulas 0/4
+            Treasure Chests
+        B.adult
+            N/A
+    3.Lost Woods
+        A.child
+            hidden holes 0/3
+            fresh soil 0/2
+            business scrubs 0/5
+            gold skulltulas 0/2
+            pieces of heart 0/2
+        B.adult
+            hidden holes 0/3
+            fresh soil 0/2
+            business scrubs 0/5
+            gold skulltulas 0/1
+            treasure chests 0/1
+
+Paper Mario The Thousand Year Door Remake
+    1.badges
+        All or Nothing - Palace of Shadow; in the room with randomly protruding spikes
+        Attack FX B - Reward for completing the '???/Elusive Badge' Trouble
+        Attack FX G - Hooktail Castle; in a jail cell accessible by using Mario's Paper form
+        Attack FX P - Charlieton (144 coins)
+        Attack FX R - Lovely Howz of Badges (After Chapter 6, 80 coins)
+    2.tattle log
+        Goomba - Rogueport Underground / Petal Meadows / Glitz Pit / Riverside Station
+        Paragoomba - Rogueport Underground / Petal Meadows / Hooktail Castle
+        Spiky Goomba - Rogueport Underground / Petal Meadows / Hooktail Castle
+        Hyper Goomba - Twilight Trail
+        H. Paragoomba - Twilight Trail
+    3.sprites
+        Hooktail Castle - By the last wiindow on the north side of the room with the flippable stairs
+        Hooktail Castle - On the left of the storage room on the third floor
+        Hooktail Castle	- Near the door to the open area on the fourth floor
+        Rogueport Underground - On the left ledge in the Thousand-Year Door room
+        Boggly Woods - To the left of the airplane panel in the flying area
+    4.trouble center
+        Need a key! - Garf - Retrieve Garf's house key from the front entrance of the Badge Shop and return it to him
+        Safe delivery... - McGoomba - Find McGoomba behind Zess T.'s. Deliver the Package to Goomfrey outside Prof. Frankly's. Return to McGoomba
+        Competitor research! - Arfur - Find Arfur in front of the Trouble Center. Tell him the prices of a Fire Flower, Sleepy Sheep, and Tasty Tonic (10, 8, and 3 coins)
+        Find this guy! - Goomther - Talk to Goomther, then chase Larson from the back area of Merlon's house, to the docks, to the back alley. Return to Goomther
+        Hit me, please! - Mousimilian - Find Mousimilian in Rogueport Square, and hit him with your Hammer until he remembers what he has forgotten
+    5.recipes
+        Choco Cake - Cake Mix, Inky Sauce - Restores 5 HP and 15 FP
+        Coco Candy - Cake Mix, Coconut - Restores 3 HP and 15 FP
+        Coconut Bomb - Coconut, Fire Flower - Inflicts damage on an enemy
+        Couple's Cake - Snow Bunny, Spicy Soup - Regenerates HP slowly. Must be eaten by Mario and his partner
+        Courage Meal - Courage Shell, Zess Dinner - Inflicts damage on an enemy
+    6.star pieces
+        Rogueport - Behind the crates near the east exit of Rogueport Square
+        Rogueport - Behind the mattress in the house near the east exit of Rogueport Square
+        Rogueport - On the northwest area of the roof of Zess T. house
+        Rogueport - On top of a crate behind Professor Frankly's house
+        Rogueport Underground - Behind the pillar next to Dazzle
+    7.misc
+        

@@ -1,0 +1,8203 @@
+[
+    {
+        "dex_number": "#001",
+        "name": "Bulbasaur",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#002",
+        "name": "Ivysaur",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#003",
+        "name": "Venusaur",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#004",
+        "name": "Charmander",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#005",
+        "name": "Charmeleon",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#006",
+        "name": "Charizard",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#007",
+        "name": "Squirtle",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#008",
+        "name": "Wartortle",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#009",
+        "name": "Blastoise",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#010",
+        "name": "Caterpie",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#011",
+        "name": "Metapod",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#012",
+        "name": "Butterfree",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#013",
+        "name": "Weedle",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#014",
+        "name": "Kakuna",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#015",
+        "name": "Beedrill",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#016",
+        "name": "Pidgey",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#017",
+        "name": "Pidgeotto",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#018",
+        "name": "Pidgeot",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#019",
+        "name": "Rattata",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#020",
+        "name": "Raticate",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#021",
+        "name": "Spearow",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#022",
+        "name": "Fearow",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#023",
+        "name": "Ekans",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#024",
+        "name": "Arbok",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#025",
+        "name": "Pikachu",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#026",
+        "name": "Raichu",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#027",
+        "name": "Sandshrew",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#028",
+        "name": "Sandslash",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#029",
+        "name": "Nidoran\u2640",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#030",
+        "name": "Nidorina",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#031",
+        "name": "Nidoqueen",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#032",
+        "name": "Nidoran\u2642",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#033",
+        "name": "Nidorino",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#034",
+        "name": "Nidoking",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#035",
+        "name": "Clefairy",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#036",
+        "name": "Clefable",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#037",
+        "name": "Vulpix",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#038",
+        "name": "Ninetales",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#039",
+        "name": "Jigglypuff",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#040",
+        "name": "Wigglytuff",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#041",
+        "name": "Zubat",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#042",
+        "name": "Golbat",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#043",
+        "name": "Oddish",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#044",
+        "name": "Gloom",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#045",
+        "name": "Vileplume",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#046",
+        "name": "Paras",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#047",
+        "name": "Parasect",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#048",
+        "name": "Venonat",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#049",
+        "name": "Venomoth",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#050",
+        "name": "Diglett",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#051",
+        "name": "Dugtrio",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#052",
+        "name": "Meowth",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#053",
+        "name": "Persian",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#054",
+        "name": "Psyduck",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#055",
+        "name": "Golduck",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#056",
+        "name": "Mankey",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#057",
+        "name": "Primeape",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#058",
+        "name": "Growlithe",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#059",
+        "name": "Arcanine",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#060",
+        "name": "Poliwag",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#061",
+        "name": "Poliwhirl",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#062",
+        "name": "Poliwrath",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#063",
+        "name": "Abra",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#064",
+        "name": "Kadabra",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#065",
+        "name": "Alakazam",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#066",
+        "name": "Machop",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#067",
+        "name": "Machoke",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#068",
+        "name": "Machamp",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#069",
+        "name": "Bellsprout",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#070",
+        "name": "Weepinbell",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#071",
+        "name": "Victreebel",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#072",
+        "name": "Tentacool",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#073",
+        "name": "Tentacruel",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#074",
+        "name": "Geodude",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#075",
+        "name": "Graveler",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#076",
+        "name": "Golem",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#077",
+        "name": "Ponyta",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#078",
+        "name": "Rapidash",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#079",
+        "name": "Slowpoke",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#080",
+        "name": "Slowbro",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#081",
+        "name": "Magnemite",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#082",
+        "name": "Magneton",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#083",
+        "name": "Farfetch\u2019d",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#084",
+        "name": "Doduo",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#085",
+        "name": "Dodrio",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#086",
+        "name": "Seel",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#087",
+        "name": "Dewgong",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#088",
+        "name": "Grimer",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#089",
+        "name": "Muk",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#090",
+        "name": "Shellder",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#091",
+        "name": "Cloyster",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#092",
+        "name": "Gastly",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#093",
+        "name": "Haunter",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#094",
+        "name": "Gengar",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#095",
+        "name": "Onix",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#096",
+        "name": "Drowzee",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#097",
+        "name": "Hypno",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#098",
+        "name": "Krabby",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#099",
+        "name": "Kingler",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#100",
+        "name": "Voltorb",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#101",
+        "name": "Electrode",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#102",
+        "name": "Exeggcute",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#103",
+        "name": "Exeggutor",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#104",
+        "name": "Cubone",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#105",
+        "name": "Marowak",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#106",
+        "name": "Hitmonlee",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#107",
+        "name": "Hitmonchan",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#108",
+        "name": "Lickitung",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#109",
+        "name": "Koffing",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#110",
+        "name": "Weezing",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#111",
+        "name": "Rhyhorn",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#112",
+        "name": "Rhydon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#113",
+        "name": "Chansey",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#114",
+        "name": "Tangela",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#115",
+        "name": "Kangaskhan",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#116",
+        "name": "Horsea",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#117",
+        "name": "Seadra",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#118",
+        "name": "Goldeen",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#119",
+        "name": "Seaking",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#120",
+        "name": "Staryu",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#121",
+        "name": "Starmie",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#122",
+        "name": "Mr. Mime",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#123",
+        "name": "Scyther",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#124",
+        "name": "Jynx",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#125",
+        "name": "Electabuzz",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#126",
+        "name": "Magmar",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#127",
+        "name": "Pinsir",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#128",
+        "name": "Tauros",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#129",
+        "name": "Magikarp",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#130",
+        "name": "Gyarados",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#131",
+        "name": "Lapras",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#132",
+        "name": "Ditto",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#133",
+        "name": "Eevee",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#134",
+        "name": "Vaporeon",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#135",
+        "name": "Jolteon",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#136",
+        "name": "Flareon",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#137",
+        "name": "Porygon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#138",
+        "name": "Omanyte",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#139",
+        "name": "Omastar",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#140",
+        "name": "Kabuto",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#141",
+        "name": "Kabutops",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#142",
+        "name": "Aerodactyl",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#143",
+        "name": "Snorlax",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#144",
+        "name": "Articuno",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#145",
+        "name": "Zapdos",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#146",
+        "name": "Moltres",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#147",
+        "name": "Dratini",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#148",
+        "name": "Dragonair",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#149",
+        "name": "Dragonite",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#150",
+        "name": "Mewtwo",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#151",
+        "name": "Mew",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#152",
+        "name": "Chikorita",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#153",
+        "name": "Bayleef",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#154",
+        "name": "Meganium",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#155",
+        "name": "Cyndaquil",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#156",
+        "name": "Quilava",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#157",
+        "name": "Typhlosion",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#158",
+        "name": "Totodile",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#159",
+        "name": "Croconaw",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#160",
+        "name": "Feraligatr",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#161",
+        "name": "Sentret",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#162",
+        "name": "Furret",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#163",
+        "name": "Hoothoot",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#164",
+        "name": "Noctowl",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#165",
+        "name": "Ledyba",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#166",
+        "name": "Ledian",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#167",
+        "name": "Spinarak",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#168",
+        "name": "Ariados",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#169",
+        "name": "Crobat",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#170",
+        "name": "Chinchou",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#171",
+        "name": "Lanturn",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#172",
+        "name": "Pichu",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#173",
+        "name": "Cleffa",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#174",
+        "name": "Igglybuff",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#175",
+        "name": "Togepi",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#176",
+        "name": "Togetic",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#177",
+        "name": "Natu",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#178",
+        "name": "Xatu",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#179",
+        "name": "Mareep",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#180",
+        "name": "Flaaffy",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#181",
+        "name": "Ampharos",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#182",
+        "name": "Bellossom",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#183",
+        "name": "Marill",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#184",
+        "name": "Azumarill",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#185",
+        "name": "Sudowoodo",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#186",
+        "name": "Politoed",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#187",
+        "name": "Hoppip",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#188",
+        "name": "Skiploom",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#189",
+        "name": "Jumpluff",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#190",
+        "name": "Aipom",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#191",
+        "name": "Sunkern",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#192",
+        "name": "Sunflora",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#193",
+        "name": "Yanma",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#194",
+        "name": "Wooper",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#195",
+        "name": "Quagsire",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#196",
+        "name": "Espeon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#197",
+        "name": "Umbreon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#198",
+        "name": "Murkrow",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#199",
+        "name": "Slowking",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#200",
+        "name": "Misdreavus",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#201",
+        "name": "Unown",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#202",
+        "name": "Wobbuffet",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#203",
+        "name": "Girafarig",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#204",
+        "name": "Pineco",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#205",
+        "name": "Forretress",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#206",
+        "name": "Dunsparce",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#207",
+        "name": "Gligar",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#208",
+        "name": "Steelix",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#209",
+        "name": "Snubbull",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#210",
+        "name": "Granbull",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#211",
+        "name": "Qwilfish",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#212",
+        "name": "Scizor",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#213",
+        "name": "Shuckle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#214",
+        "name": "Heracross",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#215",
+        "name": "Sneasel",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#216",
+        "name": "Teddiursa",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#217",
+        "name": "Ursaring",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#218",
+        "name": "Slugma",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#219",
+        "name": "Magcargo",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#220",
+        "name": "Swinub",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#221",
+        "name": "Piloswine",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#222",
+        "name": "Corsola",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#223",
+        "name": "Remoraid",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#224",
+        "name": "Octillery",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#225",
+        "name": "Delibird",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null,
+        "Redo": true
+    },
+    {
+        "dex_number": "#226",
+        "name": "Mantine",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#227",
+        "name": "Skarmory",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#228",
+        "name": "Houndour",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#229",
+        "name": "Houndoom",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#230",
+        "name": "Kingdra",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#231",
+        "name": "Phanpy",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#232",
+        "name": "Donphan",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#233",
+        "name": "Porygon2",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#234",
+        "name": "Stantler",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#235",
+        "name": "Smeargle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#236",
+        "name": "Tyrogue",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#237",
+        "name": "Hitmontop",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#238",
+        "name": "Smoochum",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#239",
+        "name": "Elekid",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#240",
+        "name": "Magby",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#241",
+        "name": "Miltank",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#242",
+        "name": "Blissey",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#243",
+        "name": "Raikou",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#244",
+        "name": "Entei",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#245",
+        "name": "Suicune",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#246",
+        "name": "Larvitar",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#247",
+        "name": "Pupitar",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#248",
+        "name": "Tyranitar",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#249",
+        "name": "Lugia",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#250",
+        "name": "Ho-Oh",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#251",
+        "name": "Celebi",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#252",
+        "name": "Treecko",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#253",
+        "name": "Grovyle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#254",
+        "name": "Sceptile",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#255",
+        "name": "Torchic",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#256",
+        "name": "Combusken",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#257",
+        "name": "Blaziken",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#258",
+        "name": "Mudkip",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#259",
+        "name": "Marshtomp",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#260",
+        "name": "Swampert",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#261",
+        "name": "Poochyena",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#262",
+        "name": "Mightyena",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#263",
+        "name": "Zigzagoon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#264",
+        "name": "Linoone",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#265",
+        "name": "Wurmple",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#266",
+        "name": "Silcoon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#267",
+        "name": "Beautifly",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#268",
+        "name": "Cascoon",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#269",
+        "name": "Dustox",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#270",
+        "name": "Lotad",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#271",
+        "name": "Lombre",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#272",
+        "name": "Ludicolo",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#273",
+        "name": "Seedot",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#274",
+        "name": "Nuzleaf",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#275",
+        "name": "Shiftry",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#276",
+        "name": "Taillow",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#277",
+        "name": "Swellow",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#278",
+        "name": "Wingull",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#279",
+        "name": "Pelipper",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#280",
+        "name": "Ralts",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#281",
+        "name": "Kirlia",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#282",
+        "name": "Gardevoir",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#283",
+        "name": "Surskit",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#284",
+        "name": "Masquerain",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#285",
+        "name": "Shroomish",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#286",
+        "name": "Breloom",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#287",
+        "name": "Slakoth",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#288",
+        "name": "Vigoroth",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#289",
+        "name": "Slaking",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#290",
+        "name": "Nincada",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#291",
+        "name": "Ninjask",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#292",
+        "name": "Shedinja",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#293",
+        "name": "Whismur",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#294",
+        "name": "Loudred",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#295",
+        "name": "Exploud",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#296",
+        "name": "Makuhita",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#297",
+        "name": "Hariyama",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#298",
+        "name": "Azurill",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#299",
+        "name": "Nosepass",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#300",
+        "name": "Skitty",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#301",
+        "name": "Delcatty",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#302",
+        "name": "Sableye",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#303",
+        "name": "Mawile",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#304",
+        "name": "Aron",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#305",
+        "name": "Lairon",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#306",
+        "name": "Aggron",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#307",
+        "name": "Meditite",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#308",
+        "name": "Medicham",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#309",
+        "name": "Electrike",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#310",
+        "name": "Manectric",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#311",
+        "name": "Plusle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#312",
+        "name": "Minun",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#313",
+        "name": "Volbeat",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#314",
+        "name": "Illumise",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#315",
+        "name": "Roselia",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#316",
+        "name": "Gulpin",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#317",
+        "name": "Swalot",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#318",
+        "name": "Carvanha",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#319",
+        "name": "Sharpedo",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#320",
+        "name": "Wailmer",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#321",
+        "name": "Wailord",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#322",
+        "name": "Numel",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#323",
+        "name": "Camerupt",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#324",
+        "name": "Torkoal",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#325",
+        "name": "Spoink",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#326",
+        "name": "Grumpig",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#327",
+        "name": "Spinda",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#328",
+        "name": "Trapinch",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#329",
+        "name": "Vibrava",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#330",
+        "name": "Flygon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#331",
+        "name": "Cacnea",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#332",
+        "name": "Cacturne",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#333",
+        "name": "Swablu",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#334",
+        "name": "Altaria",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#335",
+        "name": "Zangoose",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#336",
+        "name": "Seviper",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#337",
+        "name": "Lunatone",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#338",
+        "name": "Solrock",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#339",
+        "name": "Barboach",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#340",
+        "name": "Whiscash",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#341",
+        "name": "Corphish",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#342",
+        "name": "Crawdaunt",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#343",
+        "name": "Baltoy",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#344",
+        "name": "Claydol",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#345",
+        "name": "Lileep",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#346",
+        "name": "Cradily",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#347",
+        "name": "Anorith",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#348",
+        "name": "Armaldo",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#349",
+        "name": "Feebas",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#350",
+        "name": "Milotic",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#351",
+        "name": "Castform",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#352",
+        "name": "Kecleon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#353",
+        "name": "Shuppet",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#354",
+        "name": "Banette",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#355",
+        "name": "Duskull",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#356",
+        "name": "Dusclops",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#357",
+        "name": "Tropius",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#358",
+        "name": "Chimecho",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#359",
+        "name": "Absol",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#360",
+        "name": "Wynaut",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#361",
+        "name": "Snorunt",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#362",
+        "name": "Glalie",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#363",
+        "name": "Spheal",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#364",
+        "name": "Sealeo",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#365",
+        "name": "Walrein",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#366",
+        "name": "Clamperl",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#367",
+        "name": "Huntail",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#368",
+        "name": "Gorebyss",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#369",
+        "name": "Relicanth",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#370",
+        "name": "Luvdisc",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#371",
+        "name": "Bagon",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#372",
+        "name": "Shelgon",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#373",
+        "name": "Salamence",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#374",
+        "name": "Beldum",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#375",
+        "name": "Metang",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#376",
+        "name": "Metagross",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#377",
+        "name": "Regirock",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#378",
+        "name": "Regice",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#379",
+        "name": "Registeel",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#380",
+        "name": "Latias",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#381",
+        "name": "Latios",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#382",
+        "name": "Kyogre",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#383",
+        "name": "Groudon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#384",
+        "name": "Rayquaza",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#385",
+        "name": "Jirachi",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#386",
+        "name": "Deoxys",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#387",
+        "name": "Turtwig",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#388",
+        "name": "Grotle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#389",
+        "name": "Torterra",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#390",
+        "name": "Chimchar",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#391",
+        "name": "Monferno",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#392",
+        "name": "Infernape",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#393",
+        "name": "Piplup",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#394",
+        "name": "Prinplup",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#395",
+        "name": "Empoleon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#396",
+        "name": "Starly",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#397",
+        "name": "Staravia",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#398",
+        "name": "Staraptor",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#399",
+        "name": "Bidoof",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#400",
+        "name": "Bibarel",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#401",
+        "name": "Kricketot",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#402",
+        "name": "Kricketune",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#403",
+        "name": "Shinx",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#404",
+        "name": "Luxio",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#405",
+        "name": "Luxray",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#406",
+        "name": "Budew",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#407",
+        "name": "Roserade",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#408",
+        "name": "Cranidos",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#409",
+        "name": "Rampardos",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#410",
+        "name": "Shieldon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#411",
+        "name": "Bastiodon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#412",
+        "name": "Burmy",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#413",
+        "name": "Wormadam",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#414",
+        "name": "Mothim",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#415",
+        "name": "Combee",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#416",
+        "name": "Vespiquen",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#417",
+        "name": "Pachirisu",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#418",
+        "name": "Buizel",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#419",
+        "name": "Floatzel",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#420",
+        "name": "Cherubi",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#421",
+        "name": "Cherrim",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#422",
+        "name": "Shellos",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#423",
+        "name": "Gastrodon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#424",
+        "name": "Ambipom",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#425",
+        "name": "Drifloon",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#426",
+        "name": "Drifblim",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#427",
+        "name": "Buneary",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#428",
+        "name": "Lopunny",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#429",
+        "name": "Mismagius",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#430",
+        "name": "Honchkrow",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#431",
+        "name": "Glameow",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#432",
+        "name": "Purugly",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#433",
+        "name": "Chingling",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#434",
+        "name": "Stunky",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#435",
+        "name": "Skuntank",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#436",
+        "name": "Bronzor",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#437",
+        "name": "Bronzong",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#438",
+        "name": "Bonsly",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#439",
+        "name": "Mime Jr.",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#440",
+        "name": "Happiny",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#441",
+        "name": "Chatot",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#442",
+        "name": "Spiritomb",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#443",
+        "name": "Gible",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#444",
+        "name": "Gabite",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#445",
+        "name": "Garchomp",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#446",
+        "name": "Munchlax",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#447",
+        "name": "Riolu",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#448",
+        "name": "Lucario",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#449",
+        "name": "Hippopotas",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#450",
+        "name": "Hippowdon",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#451",
+        "name": "Skorupi",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#452",
+        "name": "Drapion",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#453",
+        "name": "Croagunk",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#454",
+        "name": "Toxicroak",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#455",
+        "name": "Carnivine",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#456",
+        "name": "Finneon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#457",
+        "name": "Lumineon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#458",
+        "name": "Mantyke",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#459",
+        "name": "Snover",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#460",
+        "name": "Abomasnow",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#461",
+        "name": "Weavile",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#462",
+        "name": "Magnezone",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#463",
+        "name": "Lickilicky",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#464",
+        "name": "Rhyperior",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#465",
+        "name": "Tangrowth",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#466",
+        "name": "Electivire",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#467",
+        "name": "Magmortar",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#468",
+        "name": "Togekiss",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#469",
+        "name": "Yanmega",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#470",
+        "name": "Leafeon",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#471",
+        "name": "Glaceon",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#472",
+        "name": "Gliscor",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#473",
+        "name": "Mamoswine",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#474",
+        "name": "Porygon-Z",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#475",
+        "name": "Gallade",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#476",
+        "name": "Probopass",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#477",
+        "name": "Dusknoir",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#478",
+        "name": "Froslass",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#479",
+        "name": "Rotom",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#480",
+        "name": "Uxie",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#481",
+        "name": "Mesprit",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#482",
+        "name": "Azelf",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#483",
+        "name": "Dialga",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#484",
+        "name": "Palkia",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#485",
+        "name": "Heatran",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#486",
+        "name": "Regigigas",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#487",
+        "name": "Giratina",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#488",
+        "name": "Cresselia",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#489",
+        "name": "Phione",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#490",
+        "name": "Manaphy",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#491",
+        "name": "Darkrai",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#492",
+        "name": "Shaymin",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#493",
+        "name": "Arceus",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#494",
+        "name": "Victini",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#495",
+        "name": "Snivy",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#496",
+        "name": "Servine",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#497",
+        "name": "Serperior",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#498",
+        "name": "Tepig",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#499",
+        "name": "Pignite",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#500",
+        "name": "Emboar",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#501",
+        "name": "Oshawott",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#502",
+        "name": "Dewott",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#503",
+        "name": "Samurott",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#504",
+        "name": "Patrat",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#505",
+        "name": "Watchog",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#506",
+        "name": "Lillipup",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#507",
+        "name": "Herdier",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#508",
+        "name": "Stoutland",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#509",
+        "name": "Purrloin",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#510",
+        "name": "Liepard",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#511",
+        "name": "Pansage",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#512",
+        "name": "Simisage",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#513",
+        "name": "Pansear",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#514",
+        "name": "Simisear",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#515",
+        "name": "Panpour",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#516",
+        "name": "Simipour",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#517",
+        "name": "Munna",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#518",
+        "name": "Musharna",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#519",
+        "name": "Pidove",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#520",
+        "name": "Tranquill",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#521",
+        "name": "Unfezant",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#522",
+        "name": "Blitzle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#523",
+        "name": "Zebstrika",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#524",
+        "name": "Roggenrola",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#525",
+        "name": "Boldore",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#526",
+        "name": "Gigalith",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#527",
+        "name": "Woobat",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#528",
+        "name": "Swoobat",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#529",
+        "name": "Drilbur",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#530",
+        "name": "Excadrill",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#531",
+        "name": "Audino",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#532",
+        "name": "Timburr",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#533",
+        "name": "Gurdurr",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#534",
+        "name": "Conkeldurr",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#535",
+        "name": "Tympole",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#536",
+        "name": "Palpitoad",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#537",
+        "name": "Seismitoad",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#538",
+        "name": "Throh",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#539",
+        "name": "Sawk",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#540",
+        "name": "Sewaddle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#541",
+        "name": "Swadloon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#542",
+        "name": "Leavanny",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#543",
+        "name": "Venipede",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#544",
+        "name": "Whirlipede",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#545",
+        "name": "Scolipede",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#546",
+        "name": "Cottonee",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#547",
+        "name": "Whimsicott",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#548",
+        "name": "Petilil",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#549",
+        "name": "Lilligant",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#550",
+        "name": "Basculin",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#551",
+        "name": "Sandile",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#552",
+        "name": "Krokorok",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#553",
+        "name": "Krookodile",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#554",
+        "name": "Darumaka",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#555",
+        "name": "Darmanitan",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#556",
+        "name": "Maractus",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#557",
+        "name": "Dwebble",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#558",
+        "name": "Crustle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#559",
+        "name": "Scraggy",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#560",
+        "name": "Scrafty",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#561",
+        "name": "Sigilyph",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#562",
+        "name": "Yamask",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#563",
+        "name": "Cofagrigus",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#564",
+        "name": "Tirtouga",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#565",
+        "name": "Carracosta",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#566",
+        "name": "Archen",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#567",
+        "name": "Archeops",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#568",
+        "name": "Trubbish",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#569",
+        "name": "Garbodor",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#570",
+        "name": "Zorua",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#571",
+        "name": "Zoroark",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#572",
+        "name": "Minccino",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#573",
+        "name": "Cinccino",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#574",
+        "name": "Gothita",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#575",
+        "name": "Gothorita",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#576",
+        "name": "Gothitelle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#577",
+        "name": "Solosis",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#578",
+        "name": "Duosion",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#579",
+        "name": "Reuniclus",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#580",
+        "name": "Ducklett",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#581",
+        "name": "Swanna",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#582",
+        "name": "Vanillite",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#583",
+        "name": "Vanillish",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#584",
+        "name": "Vanilluxe",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#585",
+        "name": "Deerling",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#586",
+        "name": "Sawsbuck",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#587",
+        "name": "Emolga",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#588",
+        "name": "Karrablast",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#589",
+        "name": "Escavalier",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#590",
+        "name": "Foongus",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#591",
+        "name": "Amoonguss",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#592",
+        "name": "Frillish",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#593",
+        "name": "Jellicent",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#594",
+        "name": "Alomomola",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#595",
+        "name": "Joltik",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#596",
+        "name": "Galvantula",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#597",
+        "name": "Ferroseed",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#598",
+        "name": "Ferrothorn",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#599",
+        "name": "Klink",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#600",
+        "name": "Klang",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#601",
+        "name": "Klinklang",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#602",
+        "name": "Tynamo",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#603",
+        "name": "Eelektrik",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#604",
+        "name": "Eelektross",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#605",
+        "name": "Elgyem",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#606",
+        "name": "Beheeyem",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#607",
+        "name": "Litwick",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#608",
+        "name": "Lampent",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#609",
+        "name": "Chandelure",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#610",
+        "name": "Axew",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#611",
+        "name": "Fraxure",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#612",
+        "name": "Haxorus",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#613",
+        "name": "Cubchoo",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#614",
+        "name": "Beartic",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#615",
+        "name": "Cryogonal",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#616",
+        "name": "Shelmet",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#617",
+        "name": "Accelgor",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#618",
+        "name": "Stunfisk",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#619",
+        "name": "Mienfoo",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#620",
+        "name": "Mienshao",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#621",
+        "name": "Druddigon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#622",
+        "name": "Golett",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#623",
+        "name": "Golurk",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#624",
+        "name": "Pawniard",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#625",
+        "name": "Bisharp",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#626",
+        "name": "Bouffalant",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#627",
+        "name": "Rufflet",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#628",
+        "name": "Braviary",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#629",
+        "name": "Vullaby",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#630",
+        "name": "Mandibuzz",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#631",
+        "name": "Heatmor",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#632",
+        "name": "Durant",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#633",
+        "name": "Deino",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#634",
+        "name": "Zweilous",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#635",
+        "name": "Hydreigon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#636",
+        "name": "Larvesta",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#637",
+        "name": "Volcarona",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#638",
+        "name": "Cobalion",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#639",
+        "name": "Terrakion",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#640",
+        "name": "Virizion",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#641",
+        "name": "Tornadus",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#642",
+        "name": "Thundurus",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#643",
+        "name": "Reshiram",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#644",
+        "name": "Zekrom",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#645",
+        "name": "Landorus",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#646",
+        "name": "Kyurem",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#647",
+        "name": "Keldeo",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#648",
+        "name": "Meloetta",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#649",
+        "name": "Genesect",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#650",
+        "name": "Chespin",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#651",
+        "name": "Quilladin",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#652",
+        "name": "Chesnaught",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#653",
+        "name": "Fennekin",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#654",
+        "name": "Braixen",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#655",
+        "name": "Delphox",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#656",
+        "name": "Froakie",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#657",
+        "name": "Frogadier",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#658",
+        "name": "Greninja",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#659",
+        "name": "Bunnelby",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#660",
+        "name": "Diggersby",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#661",
+        "name": "Fletchling",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#662",
+        "name": "Fletchinder",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#663",
+        "name": "Talonflame",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#664",
+        "name": "Scatterbug",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#665",
+        "name": "Spewpa",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#666",
+        "name": "Vivillon",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#667",
+        "name": "Litleo",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#668",
+        "name": "Pyroar",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#669",
+        "name": "Flab\u00e9b\u00e9",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#670",
+        "name": "Floette",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#671",
+        "name": "Florges",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#672",
+        "name": "Skiddo",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#673",
+        "name": "Gogoat",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#674",
+        "name": "Pancham",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#675",
+        "name": "Pangoro",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#676",
+        "name": "Furfrou",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#677",
+        "name": "Espurr",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#678",
+        "name": "Meowstic",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#679",
+        "name": "Honedge",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#680",
+        "name": "Doublade",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#681",
+        "name": "Aegislash",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#682",
+        "name": "Spritzee",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#683",
+        "name": "Aromatisse",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#684",
+        "name": "Swirlix",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#685",
+        "name": "Slurpuff",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#686",
+        "name": "Inkay",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#687",
+        "name": "Malamar",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#688",
+        "name": "Binacle",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#689",
+        "name": "Barbaracle",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#690",
+        "name": "Skrelp",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#691",
+        "name": "Dragalge",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#692",
+        "name": "Clauncher",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#693",
+        "name": "Clawitzer",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#694",
+        "name": "Helioptile",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#695",
+        "name": "Heliolisk",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#696",
+        "name": "Tyrunt",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#697",
+        "name": "Tyrantrum",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#698",
+        "name": "Amaura",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#699",
+        "name": "Aurorus",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#700",
+        "name": "Sylveon",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#701",
+        "name": "Hawlucha",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#702",
+        "name": "Dedenne",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#703",
+        "name": "Carbink",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#704",
+        "name": "Goomy",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#705",
+        "name": "Sliggoo",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#706",
+        "name": "Goodra",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#707",
+        "name": "Klefki",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#708",
+        "name": "Phantump",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#709",
+        "name": "Trevenant",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#710",
+        "name": "Pumpkaboo",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#711",
+        "name": "Gourgeist",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#712",
+        "name": "Bergmite",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#713",
+        "name": "Avalugg",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#714",
+        "name": "Noibat",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#715",
+        "name": "Noivern",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#716",
+        "name": "Xerneas",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#717",
+        "name": "Yveltal",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#718",
+        "name": "Zygarde",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#719",
+        "name": "Diancie",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#720",
+        "name": "Hoopa",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#721",
+        "name": "Volcanion",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#722",
+        "name": "Rowlet",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#723",
+        "name": "Dartrix",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#724",
+        "name": "Decidueye",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#725",
+        "name": "Litten",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#726",
+        "name": "Torracat",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#727",
+        "name": "Incineroar",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#728",
+        "name": "Popplio",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#729",
+        "name": "Brionne",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#730",
+        "name": "Primarina",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#731",
+        "name": "Pikipek",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#732",
+        "name": "Trumbeak",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#733",
+        "name": "Toucannon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#734",
+        "name": "Yungoos",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#735",
+        "name": "Gumshoos",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#736",
+        "name": "Grubbin",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#737",
+        "name": "Charjabug",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#738",
+        "name": "Vikavolt",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#739",
+        "name": "Crabrawler",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#740",
+        "name": "Crabominable",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#741",
+        "name": "Oricorio",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#742",
+        "name": "Cutiefly",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#743",
+        "name": "Ribombee",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#744",
+        "name": "Rockruff",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#745",
+        "name": "Lycanroc",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#746",
+        "name": "Wishiwashi",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#747",
+        "name": "Mareanie",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#748",
+        "name": "Toxapex",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#749",
+        "name": "Mudbray",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#750",
+        "name": "Mudsdale",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#751",
+        "name": "Dewpider",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#752",
+        "name": "Araquanid",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#753",
+        "name": "Fomantis",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#754",
+        "name": "Lurantis",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#755",
+        "name": "Morelull",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#756",
+        "name": "Shiinotic",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#757",
+        "name": "Salandit",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#758",
+        "name": "Salazzle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#759",
+        "name": "Stufful",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#760",
+        "name": "Bewear",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#761",
+        "name": "Bounsweet",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#762",
+        "name": "Steenee",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#763",
+        "name": "Tsareena",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#764",
+        "name": "Comfey",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#765",
+        "name": "Oranguru",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#766",
+        "name": "Passimian",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#767",
+        "name": "Wimpod",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#768",
+        "name": "Golisopod",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#769",
+        "name": "Sandygast",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#770",
+        "name": "Palossand",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#771",
+        "name": "Pyukumuku",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#772",
+        "name": "Type: Null",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#773",
+        "name": "Silvally",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#774",
+        "name": "Minior",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#775",
+        "name": "Komala",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#776",
+        "name": "Turtonator",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#777",
+        "name": "Togedemaru",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#778",
+        "name": "Mimikyu",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#779",
+        "name": "Bruxish",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#780",
+        "name": "Drampa",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#781",
+        "name": "Dhelmise",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#782",
+        "name": "Jangmo-o",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#783",
+        "name": "Hakamo-o",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#784",
+        "name": "Kommo-o",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#785",
+        "name": "Tapu Koko",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#786",
+        "name": "Tapu Lele",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#787",
+        "name": "Tapu Bulu",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#788",
+        "name": "Tapu Fini",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#789",
+        "name": "Cosmog",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#790",
+        "name": "Cosmoem",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#791",
+        "name": "Solgaleo",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#792",
+        "name": "Lunala",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#793",
+        "name": "Nihilego",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#794",
+        "name": "Buzzwole",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#795",
+        "name": "Pheromosa",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#796",
+        "name": "Xurkitree",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#797",
+        "name": "Celesteela",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#798",
+        "name": "Kartana",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#799",
+        "name": "Guzzlord",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#800",
+        "name": "Necrozma",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#801",
+        "name": "Magearna",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#802",
+        "name": "Marshadow",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#803",
+        "name": "Poipole",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#804",
+        "name": "Naganadel",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#805",
+        "name": "Stakataka",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#806",
+        "name": "Blacephalon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#807",
+        "name": "Zeraora",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#808",
+        "name": "Meltan",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#809",
+        "name": "Melmetal",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#810",
+        "name": "Grookey",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#811",
+        "name": "Thwackey",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#812",
+        "name": "Rillaboom",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#813",
+        "name": "Scorbunny",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#814",
+        "name": "Raboot",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#815",
+        "name": "Cinderace",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#816",
+        "name": "Sobble",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#817",
+        "name": "Drizzile",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#818",
+        "name": "Inteleon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#819",
+        "name": "Skwovet",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#820",
+        "name": "Greedent",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#821",
+        "name": "Rookidee",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#822",
+        "name": "Corvisquire",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#823",
+        "name": "Corviknight",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#824",
+        "name": "Blipbug",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#825",
+        "name": "Dottler",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#826",
+        "name": "Orbeetle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#827",
+        "name": "Nickit",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#828",
+        "name": "Thievul",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#829",
+        "name": "Gossifleur",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#830",
+        "name": "Eldegoss",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#831",
+        "name": "Wooloo",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#832",
+        "name": "Dubwool",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#833",
+        "name": "Chewtle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#834",
+        "name": "Drednaw",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#835",
+        "name": "Yamper",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#836",
+        "name": "Boltund",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#837",
+        "name": "Rolycoly",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#838",
+        "name": "Carkol",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#839",
+        "name": "Coalossal",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#840",
+        "name": "Applin",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#841",
+        "name": "Flapple",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#842",
+        "name": "Appletun",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#843",
+        "name": "Silicobra",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#844",
+        "name": "Sandaconda",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#845",
+        "name": "Cramorant",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#846",
+        "name": "Arrokuda",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#847",
+        "name": "Barraskewda",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#848",
+        "name": "Toxel",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#849",
+        "name": "Toxtricity",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#850",
+        "name": "Sizzlipede",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#851",
+        "name": "Centiskorch",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#852",
+        "name": "Clobbopus",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#853",
+        "name": "Grapploct",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#854",
+        "name": "Sinistea",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#855",
+        "name": "Polteageist",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#856",
+        "name": "Hatenna",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#857",
+        "name": "Hattrem",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#858",
+        "name": "Hatterene",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#859",
+        "name": "Impidimp",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#860",
+        "name": "Morgrem",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#861",
+        "name": "Grimmsnarl",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#862",
+        "name": "Obstagoon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#863",
+        "name": "Perrserker",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#864",
+        "name": "Cursola",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#865",
+        "name": "Sirfetch\u2019d",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#866",
+        "name": "Mr. Rime",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#867",
+        "name": "Runerigus",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#868",
+        "name": "Milcery",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#869",
+        "name": "Alcremie",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#870",
+        "name": "Falinks",
+        "captured": true,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#871",
+        "name": "Pincurchin",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#872",
+        "name": "Snom",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#873",
+        "name": "Frosmoth",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#874",
+        "name": "Stonjourner",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#875",
+        "name": "Eiscue",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#876",
+        "name": "Indeedee",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#877",
+        "name": "Morpeko",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#878",
+        "name": "Cufant",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#879",
+        "name": "Copperajah",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#880",
+        "name": "Dracozolt",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#881",
+        "name": "Arctozolt",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#882",
+        "name": "Dracovish",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#883",
+        "name": "Arctovish",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#884",
+        "name": "Duraludon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#885",
+        "name": "Dreepy",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#886",
+        "name": "Drakloak",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#887",
+        "name": "Dragapult",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#888",
+        "name": "Zacian",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#889",
+        "name": "Zamazenta",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#890",
+        "name": "Eternatus",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#891",
+        "name": "Kubfu",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#892",
+        "name": "Urshifu",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#893",
+        "name": "Zarude",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#894",
+        "name": "Regieleki",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#895",
+        "name": "Regidrago",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#896",
+        "name": "Glastrier",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#897",
+        "name": "Spectrier",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#898",
+        "name": "Calyrex",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#899",
+        "name": "Wyrdeer",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#900",
+        "name": "Kleavor",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#901",
+        "name": "Ursaluna",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#902",
+        "name": "Basculegion",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#903",
+        "name": "Sneasler",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#904",
+        "name": "Overqwil",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#905",
+        "name": "Enamorus",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#906",
+        "name": "Sprigatito",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#907",
+        "name": "Floragato",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#908",
+        "name": "Meowscarada",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#909",
+        "name": "Fuecoco",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#910",
+        "name": "Crocalor",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#911",
+        "name": "Skeledirge",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#912",
+        "name": "Quaxly",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#913",
+        "name": "Quaxwell",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#914",
+        "name": "Quaquaval",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#915",
+        "name": "Lechonk",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#916",
+        "name": "Oinkologne",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#917",
+        "name": "Tarountula",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#918",
+        "name": "Spidops",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#919",
+        "name": "Nymble",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#920",
+        "name": "Lokix",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#921",
+        "name": "Pawmi",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#922",
+        "name": "Pawmo",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#923",
+        "name": "Pawmot",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#924",
+        "name": "Tandemaus",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#925",
+        "name": "Maushold",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#926",
+        "name": "Fidough",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#927",
+        "name": "Dachsbun",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#928",
+        "name": "Smoliv",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#929",
+        "name": "Dolliv",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#930",
+        "name": "Arboliva",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#931",
+        "name": "Squawkabilly",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#932",
+        "name": "Nacli",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#933",
+        "name": "Naclstack",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#934",
+        "name": "Garganacl",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#935",
+        "name": "Charcadet",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#936",
+        "name": "Armarouge",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#937",
+        "name": "Ceruledge",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#938",
+        "name": "Tadbulb",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#939",
+        "name": "Bellibolt",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#940",
+        "name": "Wattrel",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#941",
+        "name": "Kilowattrel",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#942",
+        "name": "Maschiff",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#943",
+        "name": "Mabosstiff",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#944",
+        "name": "Shroodle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#945",
+        "name": "Grafaiai",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#946",
+        "name": "Bramblin",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#947",
+        "name": "Brambleghast",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#948",
+        "name": "Toedscool",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#949",
+        "name": "Toedscruel",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#950",
+        "name": "Klawf",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#951",
+        "name": "Capsakid",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#952",
+        "name": "Scovillain",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#953",
+        "name": "Rellor",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#954",
+        "name": "Rabsca",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#955",
+        "name": "Flittle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#956",
+        "name": "Espathra",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#957",
+        "name": "Tinkatink",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#958",
+        "name": "Tinkatuff",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#959",
+        "name": "Tinkaton",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#960",
+        "name": "Wiglett",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#961",
+        "name": "Wugtrio",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#962",
+        "name": "Bombirdier",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#963",
+        "name": "Finizen",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#964",
+        "name": "Palafin",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#965",
+        "name": "Varoom",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#966",
+        "name": "Revavroom",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#967",
+        "name": "Cyclizar",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#968",
+        "name": "Orthworm",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#969",
+        "name": "Glimmet",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#970",
+        "name": "Glimmora",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#971",
+        "name": "Greavard",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#972",
+        "name": "Houndstone",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#973",
+        "name": "Flamigo",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#974",
+        "name": "Cetoddle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#975",
+        "name": "Cetitan",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#976",
+        "name": "Veluza",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#977",
+        "name": "Dondozo",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#978",
+        "name": "Tatsugiri",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#979",
+        "name": "Annihilape",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#980",
+        "name": "Clodsire",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#981",
+        "name": "Farigiraf",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#982",
+        "name": "Dudunsparce",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#983",
+        "name": "Kingambit",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#984",
+        "name": "Great Tusk",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#985",
+        "name": "Scream Tail",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#986",
+        "name": "Brute Bonnet",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#987",
+        "name": "Flutter Mane",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#988",
+        "name": "Slither Wing",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#989",
+        "name": "Sandy Shocks",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#990",
+        "name": "Iron Treads",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#991",
+        "name": "Iron Bundle",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#992",
+        "name": "Iron Hands",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#993",
+        "name": "Iron Jugulis",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#994",
+        "name": "Iron Moth",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#995",
+        "name": "Iron Thorns",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#996",
+        "name": "Frigibax",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#997",
+        "name": "Arctibax",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#998",
+        "name": "Baxcalibur",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#999",
+        "name": "Gimmighoul",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1000",
+        "name": "Gholdengo",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1001",
+        "name": "Wo-Chien",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1002",
+        "name": "Chien-Pao",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1003",
+        "name": "Ting-Lu",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1004",
+        "name": "Chi-Yu",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1005",
+        "name": "Roaring Moon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1006",
+        "name": "Iron Valiant",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1007",
+        "name": "Koraidon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1008",
+        "name": "Miraidon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1009",
+        "name": "Walking Wake",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1010",
+        "name": "Iron Leaves",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1011",
+        "name": "Dipplin",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1012",
+        "name": "Poltchageist",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1013",
+        "name": "Sinistcha",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1014",
+        "name": "Okidogi",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1015",
+        "name": "Munkidori",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1016",
+        "name": "Fezandipiti",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1017",
+        "name": "Ogerpon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1018",
+        "name": "Archaludon",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1019",
+        "name": "Hydrapple",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1020",
+        "name": "Gouging Fire",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1021",
+        "name": "Raging Bolt",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1022",
+        "name": "Iron Boulder",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1023",
+        "name": "Iron Crown",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1024",
+        "name": "Terapagos",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    },
+    {
+        "dex_number": "#1025",
+        "name": "Pecharunt",
+        "captured": false,
+        "mega": false,
+        "gmax": false,
+        "regional": null
+    }
+]

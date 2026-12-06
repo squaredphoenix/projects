@@ -1,0 +1,743 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/2006'>
+	<title>Mail Filters</title>
+	<author>
+		<name>Nicholas Eriser</name>
+		<email>nicholaseriser@gmail.com</email>
+	</author>
+
+	<!-- ==================== JOB BOARDS ==================== -->
+
+	<!-- Job Boards: keyword catch -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='from:linkedin.com OR from:linkedin OR from:indeed.com OR from:glassdoor.com OR from:ziprecruiter.com'/>
+		<apps:property name='label' value='Job Boards'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- ==================== AEROSPACE & DEFENSE ==================== -->
+
+	<!-- AeroVironment: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"AeroVironment" OR "avinc.com"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/AeroVironment'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Axient: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='axient+autoreply@talent.icims.com'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Axient'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Axient: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Axient"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Axient'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Blue Origin: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='blueorigin@myworkday.com'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Blue Origin'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Blue Origin: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Blue Origin"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Blue Origin'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- FIRST RF: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"FIRST RF"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/FIRST RF'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- General Dynamics Mission Systems: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='gdms@nurture.icims.com'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/General Dynamics Mission Systems'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- General Dynamics Mission Systems: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"General Dynamics" OR "General Dynamics Mission Systems"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/General Dynamics Mission Systems'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- HII: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Huntington Ingalls" OR "HII Careers" OR "HII Talent"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/HII'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Jacobs / Amentum: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='do_not_reply@invalidemail.com'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Jacobs/Amentum'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Jacobs / Amentum: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Amentum" OR "Amentum Talent"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Jacobs/Amentum'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Knight Federal Solutions: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Knight Federal Solutions"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Knight Federal Solutions'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- L3Harris Technologies: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"L3Harris" OR "L3 Harris"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/L3Harris Technologies'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Leidos: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='leidos@myworkday.com'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Leidos'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Leidos: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Leidos"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Leidos'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Lockheed Martin: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='@lmco.com OR @lockheedmartin.vssend.com'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Lockheed Martin'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Lockheed Martin: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Lockheed Martin"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Lockheed Martin'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- METECS: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"METECS" OR "metecs"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/METECS'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Northrop Grumman: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='@northropgrumman.careers OR @ngc.com'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Northrop Grumman'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Northrop Grumman: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Northrop Grumman"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Northrop Grumman'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- RTX / Raytheon: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Raytheon" OR "RTX Careers" OR "RTX Talent"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/RTX'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- SAIC: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='SAICCareers@invalidemail.com'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/SAIC'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- SAIC: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"SAIC Careers" OR "SAIC Talent" OR "Science Applications International"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/SAIC'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Saronic: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Saronic"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Saronic'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Scientific Research Corporation: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Scientific Research Corporation"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Scientific Research Corporation'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Sierra Nevada Corporation: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Sierra Nevada Corporation" OR "Sierra Nevada Company"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Sierra Nevada Corporation'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- SpaceX: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"SpaceX"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/SpaceX'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Tactical Air Support: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Tactical Air Support"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/Tactical Air Support'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- ZelTech: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"ZelTechnologies" OR "ZelTech"'/>
+		<apps:property name='label' value='Jobs/Aerospace &amp; Defense/ZelTech'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- ==================== COLLEGES ==================== -->
+
+	<!-- Florida Polytechnic University: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Florida Polytechnic" OR "flpoly"'/>
+		<apps:property name='label' value='Jobs/Colleges/Flpoly'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- UCF: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='ucf@myworkday.com'/>
+		<apps:property name='label' value='Jobs/Colleges/UCF'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- UCF: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"University of Central Florida" OR "UCF Careers" OR "UCF Talent"'/>
+		<apps:property name='label' value='Jobs/Colleges/UCF'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- University of Florida: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"University of Florida" OR "UF Careers" OR "UF Talent"'/>
+		<apps:property name='label' value='Jobs/Colleges/UF'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- USF: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='no-reply@usf.edu'/>
+		<apps:property name='label' value='Jobs/Colleges/USF'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- USF: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"University of South Florida" OR "USF Careers" OR "USF Talent"'/>
+		<apps:property name='label' value='Jobs/Colleges/USF'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- ==================== DELIVERY & LOGISTICS ==================== -->
+
+	<!-- Delta Air Lines: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='TalentAcquisitiondonotreply@delta.com OR no-reply@panpowered.com'/>
+		<apps:property name='label' value='Jobs/Delivery &amp; Logistics/Delta Air Lines'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- DoorDash: keyword (uses Greenhouse, shared domain) -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"DoorDash"'/>
+		<apps:property name='label' value='Jobs/Delivery &amp; Logistics/DoorDash'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- MTA: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='mailer@transactional.talemetryservice.com'/>
+		<apps:property name='label' value='Jobs/Delivery &amp; Logistics/MTA'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- MTA: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Metropolitan Transportation Authority"'/>
+		<apps:property name='label' value='Jobs/Delivery &amp; Logistics/MTA'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Nike: keyword (uses Workday, careers.nike.com) -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Nike Careers" OR "Nike Talent" OR "NIKE, Inc." OR nike@myworkday.com'/>
+		<apps:property name='label' value='Jobs/Delivery &amp; Logistics/Nike'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- ==================== GAME DEVELOPMENT & ENTERTAINMENT ==================== -->
+
+	<!-- Aspyr: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Aspyr"'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/Aspyr'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Disney: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='@disney.com OR @lucasfilm.com OR @pixar.com OR @ilm.com OR @espn.com'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/Disney'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Disney: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Walt Disney" OR "Disney Careers" OR "Disney Talent"'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/Disney'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- EA / Electronic Arts: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Electronic Arts" OR "EA Careers" OR "EA Talent"'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/EA'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Epic Games: keyword (uses Greenhouse, shared domain) -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Epic Games"'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/Epic Games'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Hasbro: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Hasbro"'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/Hasbro'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Live Events x Pyrotecnico: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Pyrotecnico" OR "liveevents.com" OR "Live Events"'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/Live Events x Pyrotecnico'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Nintendo: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Nintendo"'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/Nintendo'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- PlayStation / Sony Interactive Entertainment: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='@sony.com'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/PlayStation'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- PlayStation / Sony Interactive Entertainment: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"PlayStation" OR "Sony Interactive Entertainment" OR "SIE Careers"'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/PlayStation'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Pokemon: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"The Pokémon Company" OR "Pokemon Company International"'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/Pokemon'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Rockstar Games: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='@rockstargames.com'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/Rockstar'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Rockstar Games: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Rockstar Games" OR "Rockstar Careers" OR "Rockstar Talent"'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/Rockstar'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Spotify: keyword (uses Lever) -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Spotify" OR "lifeatspotify.com"'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/Spotify'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Twitch: keyword (Amazon subsidiary, shared @amazon.com domain) -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Twitch" recruiting OR "Twitch" careers OR "Twitch" hiring OR "careers.twitch.com"'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/Twitch'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Warner Bros. Discovery: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='@wbd.com'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/Warner Bros. Discovery'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Warner Bros. Discovery: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Warner Bros. Discovery" OR "Warner Bros Discovery" OR "WBD Careers"'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/Warner Bros. Discovery'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- ZeniMax: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"ZeniMax" OR "zenimax.com"'/>
+		<apps:property name='label' value='Jobs/Game Development &amp; Entertainment/ZeniMax'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- ==================== TECHNOLOGY & SOFTWARE ==================== -->
+
+	<!-- Adobe: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='adobe@myworkday.com'/>
+		<apps:property name='label' value='Jobs/Technology &amp; Software/Adobe'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Adobe: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Adobe Careers" OR "Adobe Talent" OR "Adobe Recruiting"'/>
+		<apps:property name='label' value='Jobs/Technology &amp; Software/Adobe'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Amazon Jobs: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='recruiting-systems-prod@amazon.com OR noreply-ops-jobs@amazon.com OR applicationhelp@amazon.com OR talentacquisition@amazon.com'/>
+		<apps:property name='label' value='Jobs/Technology &amp; Software/Amazon'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Amazon Jobs: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Amazon Jobs" OR "amazon.jobs" OR "Amazon Talent" OR "Amazon Recruiting"'/>
+		<apps:property name='label' value='Jobs/Technology &amp; Software/Amazon'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- AMD: keyword (uses iCIMS, shared domain) -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"AMD Careers" OR "AMD Talent" OR "Advanced Micro Devices" OR "AMD Recruiting"'/>
+		<apps:property name='label' value='Jobs/Technology &amp; Software/AMD'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Azure Summit: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Azure Summit"'/>
+		<apps:property name='label' value='Jobs/Technology &amp; Software/Azure Summit'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- DiSTI Corporation: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"DiSTI" OR "The DiSTI Corporation"'/>
+		<apps:property name='label' value='Jobs/Technology &amp; Software/DiSTI'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- IBM: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"IBM Careers" OR "IBM Talent" OR "IBM Recruiting"'/>
+		<apps:property name='label' value='Jobs/Technology &amp; Software/IBM'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Microsoft: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='@microsoft.com'/>
+		<apps:property name='hasTheWord' value='careers OR recruiting OR talent OR application OR interview OR hiring'/>
+		<apps:property name='label' value='Jobs/Technology &amp; Software/Microsoft'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Microsoft: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Microsoft Careers" OR "Microsoft Talent" OR "Microsoft Recruiting" OR "apply.careers.microsoft.com"'/>
+		<apps:property name='label' value='Jobs/Technology &amp; Software/Microsoft'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- OpenAI: sender -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='from' value='@openai.com OR @email.openai.com'/>
+		<apps:property name='hasTheWord' value='careers OR recruiting OR talent OR application OR interview OR hiring'/>
+		<apps:property name='label' value='Jobs/Technology &amp; Software/OpenAI'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- OpenAI: keyword fallback -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"OpenAI Careers" OR "OpenAI Talent" OR "OpenAI Recruiting"'/>
+		<apps:property name='label' value='Jobs/Technology &amp; Software/OpenAI'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+	<!-- Rovex Technologies Corporation: keyword -->
+	<entry>
+		<category term='filter'></category>
+		<title>Mail Filter</title>
+		<content></content>
+		<apps:property name='hasTheWord' value='"Rovex Technologies Corporation"'/>
+		<apps:property name='label' value='Jobs/Technology &amp; Software/Rovex Technologies'/>
+		<apps:property name='shouldArchive' value='true'/>
+	</entry>
+
+</feed>

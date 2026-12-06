@@ -1,0 +1,291 @@
+.panel {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  color: #ecfdf5;
+  overflow: hidden;
+}
+
+/* ── Header ── */
+.header {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.dexNumber {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #52b788;
+  letter-spacing: 1px;
+  margin-bottom: 0.25rem;
+}
+
+.pokemonImage {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+  transition: filter 0.3s ease;
+}
+
+.pokemonName {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-top: 0.5rem;
+  text-align: center;
+}
+
+/* ── Capture toggle button ── */
+.captureBtn {
+  margin-top: 0.75rem;
+  width: 100%;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-radius: 8px;
+  transition: opacity 0.2s ease;
+}
+
+/* ── Scrollable body ── */
+.body {
+  flex: 1;
+  overflow-y: auto;
+  padding-top: 1rem;
+  scrollbar-width: thin;
+  scrollbar-color: #52b788 transparent;
+}
+
+.body::-webkit-scrollbar {
+  width: 4px;
+}
+
+.body::-webkit-scrollbar-thumb {
+  background: #52b788;
+  border-radius: 4px;
+}
+
+/* ── Section headings ── */
+.sectionTitle {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #52b788;
+  margin-bottom: 0.5rem;
+}
+
+/* ── Battle Forms badges ── */
+.battleFormsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.25rem;
+}
+
+.battleFormBadge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 0.3rem 0.75rem;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+
+.battleFormMega {
+  background: rgba(138, 92, 246, 0.15);
+  border: 1px solid rgba(138, 92, 246, 0.45);
+  color: #c4b5fd;
+}
+
+.battleFormGmax {
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.4);
+  color: #fca5a5;
+}
+
+/* ── Related Forms ── */
+.relatedFormsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.relatedFormCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.4rem 0.5rem;
+  border-radius: 10px;
+  background: rgba(82, 183, 136, 0.08);
+  border: 1px solid rgba(82, 183, 136, 0.25);
+  cursor: pointer;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease;
+  width: 80px;
+}
+
+.relatedFormCard:hover {
+  background: rgba(82, 183, 136, 0.2);
+  border-color: rgba(82, 183, 136, 0.55);
+}
+
+.relatedFormImageWrapper {
+  position: relative;
+  width: 48px;
+  height: 48px;
+}
+
+.relatedFormImage {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  transition: filter 0.2s ease;
+}
+
+/* Captured status dot — bottom-right of image */
+.relatedFormCaptured,
+.relatedFormUncaptured {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(10, 28, 21, 0.9);
+}
+
+.relatedFormCaptured {
+  background: #52b788;
+}
+
+.relatedFormUncaptured {
+  background: #6c757d;
+}
+
+.relatedFormName {
+  font-size: 0.62rem;
+  font-weight: 600;
+  color: #95d5b2;
+  text-align: center;
+  line-height: 1.2;
+  word-break: break-word;
+}
+
+/* ── Generation tabs ── */
+.genTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(82, 183, 136, 0.2);
+  padding-bottom: 0.5rem;
+}
+
+.genTab {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  padding: 0.3rem 0.65rem;
+  border-radius: 6px;
+  color: #95d5b2 !important;
+  background: transparent;
+  border: 1px solid rgba(82, 183, 136, 0.25);
+  cursor: pointer;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+  white-space: nowrap;
+}
+
+.genTab:hover {
+  background: rgba(82, 183, 136, 0.12);
+  border-color: rgba(82, 183, 136, 0.5);
+  color: #d8f3dc !important;
+}
+
+.genTabActive {
+  background: rgba(82, 183, 136, 0.22) !important;
+  border-color: #52b788 !important;
+  color: #d8f3dc !important;
+}
+
+/* ── Generation block (content under active tab) ── */
+.generationBlock {
+  margin-bottom: 0.75rem;
+}
+
+.gameRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding-left: 0.5rem;
+  border-left: 2px solid rgba(82, 183, 136, 0.2);
+  margin-bottom: 0.5rem;
+}
+
+.gameEntry {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.gameAvailable {
+  color: #52b788;
+  font-size: 1rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.gameUnavailable {
+  color: #6c757d;
+  font-size: 1rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.gameLabel {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #d8f3dc;
+}
+
+.locationList {
+  font-size: 0.88rem;
+  color: #95d5b2;
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.locationItem::before {
+  content: "↳";
+  opacity: 0.6;
+}
+
+/* ── Empty state ── */
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 0.75rem;
+  text-align: center;
+  opacity: 0.5;
+}
+
+.emptyIcon {
+  font-size: 3rem;
+}
+
+.emptyText {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
